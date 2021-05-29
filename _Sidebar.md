@@ -11,3 +11,7 @@
 * [Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Code-Artifacts)
 * [Organizing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Code-Artifacts)
 * [Synchronizing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Synchronizing-Code-Artifacts)
+
+## Managing papers
+* [Finding and Reading Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Finding-and-Reading-Papers)
+* [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers)
