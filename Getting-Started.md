@@ -24,7 +24,5 @@ You can come up with your own system of
 
 **Organize your directories.**
 
-# Set up Box
-
 # Set up a high performance computing environment (optional)
 
