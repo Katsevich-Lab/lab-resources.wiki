@@ -4,7 +4,10 @@
 
 ## Managing data 
 * [Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
-* [Data Artifact Storage](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifact-Storage)
+* [Storing Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Storing-Data-Artifacts)
+* [Moving Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Moving-Data-Artifacts)
 
 ## Managing code
-
+* [Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Code-Artifacts)
+* [Storing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Storing-Code-Artifacts)
+* [Moving Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Moving-Code-Artifacts)
