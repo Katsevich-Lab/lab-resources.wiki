@@ -1,6 +1,6 @@
 ## General
 * [Home](https://github.com/Katsevich-Lab/lab-resources/wiki)
-* [Getting Started]()
+* [Getting Started](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started)
 
 ## Managing data 
 * [Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
