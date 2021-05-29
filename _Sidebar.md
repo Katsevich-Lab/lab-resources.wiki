@@ -15,3 +15,11 @@
 ## Managing papers
 * [Finding and Reading Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Finding-and-Reading-Papers)
 * [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers)
+
+## Tutorials
+
+### Statistics
+* [Generalized Linear Models](https://timothy-barry.github.io/posts/2020-07-07-generalized-linear-models/)
+### Genomics
+
+### Computing
