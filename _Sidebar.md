@@ -6,7 +6,8 @@
 
 ## Managing data
  
-* [Data artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
+* [Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
+* [Data Artifact Storage](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifact-Storage)
 
 ## Managing code
 
