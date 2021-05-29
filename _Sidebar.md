@@ -1,6 +1,6 @@
 ## General
 * [Overview](https://github.com/Katsevich-Lab/lab-resources/wiki)
-* [Organization](https://github.com/Katsevich-Lab/lab-resources/Organization)
+* [Organization](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization)
 * [Getting Started](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started)
 
 ## Managing data 
