@@ -1,7 +1,7 @@
 A daunting but important part of academic life is keeping up with the literature. The following are some habits I’ve developed that allow me to stay up to date without getting too overwhelmed.
 
 # Finding papers
-<img align="right" src="https://github.com/Katsevich-Lab/lab-resources/blob/main/images/Feedly.png">!
+<img align="right" src="https://github.com/Katsevich-Lab/lab-resources/blob/main/images/Feedly.png">
 
 How do you know which papers are coming out? Sometimes you hear about them during talks or conversations, and those are good times to make a note of papers that seem relevant. However, often relevant papers come out without making themselves known to you. A common solution I have adopted is to subscribe to a set of preprint servers and journals. I use [Feedly](https://feedly.com/), which is both free and convenient. It aggregates all the new papers from the sources I have chosen, and has a nice interface that allows me to mark certain articles as read, to save others for later, and so on. As an example, at right is a screenshot from my Feedly with the preprint servers and journals I am currently subscribed to.
 
