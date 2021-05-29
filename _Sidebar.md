@@ -19,7 +19,13 @@
 ## Tutorials
 
 ### Statistics
+* [Exponential Families](https://timothy-barry.github.io/posts/2020-06-22-exponential-families/)
 * [Generalized Linear Models](https://timothy-barry.github.io/posts/2020-07-07-generalized-linear-models/)
+* [Negative Binomial Distributions](https://timothy-barry.github.io/posts/2020-06-16-gamma-poisson-nb/)
+
 ### Genomics
+* [Next-Generation Sequencing](https://timothy-barry.github.io/posts/2020-06-03-second-generation-sequencing/)
+* [Enhancers](https://timothy-barry.github.io/posts/2020-05-27-enhancers/)
 
 ### Computing
+* [How to create an R package](https://amspector100.github.io/packageguidelines/)
