@@ -4,10 +4,10 @@
 
 ## Managing data 
 * [Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
-* [Storing Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Storing-Data-Artifacts)
-* [Moving Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Moving-Data-Artifacts)
+* [Organizing Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-Artifacts)
+* [Synchronizing Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Synchronizing-Data-Artifacts)
 
 ## Managing code
 * [Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Code-Artifacts)
-* [Storing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Storing-Code-Artifacts)
-* [Moving Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Moving-Code-Artifacts)
+* [Organizing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Code-Artifacts)
+* [Synchronizing Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Synchronizing-Code-Artifacts)
