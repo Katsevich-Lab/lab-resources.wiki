@@ -20,12 +20,3 @@
 * [Statistics](https://github.com/Katsevich-Lab/lab-resources/wiki/Statistics-Tutorials)
 * [Genomics](https://github.com/Katsevich-Lab/lab-resources/wiki/Genomics-Tutorials)
 * [Computing](https://github.com/Katsevich-Lab/lab-resources/wiki/Computing-Tutorials)
-
-### Genomics
-* [Next-Generation Sequencing](https://timothy-barry.github.io/posts/2020-06-03-second-generation-sequencing/)
-* [Enhancers](https://timothy-barry.github.io/posts/2020-05-27-enhancers/)
-
-### Computing
-* [Creating an R package](https://amspector100.github.io/packageguidelines/)
-* [Git and Github](https://kbroman.org/github_tutorial/)
-* [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r)
