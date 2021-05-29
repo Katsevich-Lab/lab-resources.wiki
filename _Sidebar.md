@@ -17,11 +17,9 @@
 * [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers)
 
 ## Tutorials
-
-### Statistics
-* [Exponential Families](https://timothy-barry.github.io/posts/2020-06-22-exponential-families/)
-* [Generalized Linear Models](https://timothy-barry.github.io/posts/2020-07-07-generalized-linear-models/)
-* [Negative Binomial Distributions](https://timothy-barry.github.io/posts/2020-06-16-gamma-poisson-nb/)
+* [Statistics](https://github.com/Katsevich-Lab/lab-resources/wiki/Statistics-Tutorials)
+* [Genomics](https://github.com/Katsevich-Lab/lab-resources/wiki/Genomics-Tutorials)
+* [Computing](https://github.com/Katsevich-Lab/lab-resources/wiki/Computing-Tutorials)
 
 ### Genomics
 * [Next-Generation Sequencing](https://timothy-barry.github.io/posts/2020-06-03-second-generation-sequencing/)
