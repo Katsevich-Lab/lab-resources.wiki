@@ -1,7 +1,6 @@
 ## General
 
 * [Home](https://github.com/Katsevich-Lab/lab-resources/wiki)
-
 * [Getting Started]()
 
 ## Managing data
