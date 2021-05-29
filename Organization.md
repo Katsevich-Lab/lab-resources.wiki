@@ -1,0 +1,1 @@
+![](https://github.com/Katsevich-Lab/lab-resources/blob/main/images/lab-organization.png)
