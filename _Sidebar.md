@@ -6,8 +6,8 @@
 ## Data and Code
 * [Data Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Data-Artifacts)
 * [Code Artifacts](https://github.com/Katsevich-Lab/lab-resources/wiki/Code-Artifacts)
-* [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-Artifacts)
-* [Synchronizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Synchronizing-Data-Artifacts)
+* [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code)
+* [Synchronizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Synchronizing-Data-and-Code)
 
 ## Papers
 * [Finding and Reading Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Finding-and-Reading-Papers)
