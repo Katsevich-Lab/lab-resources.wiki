@@ -1,26 +1,21 @@
-There are several levels of organization.
+The main organizational units are *projects*, which (hopefully) each lead to manuscripts. Each of our projects/manuscripts, in turn, engages with the data and/or results reported by several externally-written papers. See the "Organization" panel in the schematic below. In the context of each project, we work with *code artifacts* (pieces of code, whether in R, bash, LaTeX, or something else) and *data artifacts* (any files output by a biological experiment or code artifact). 
 
-# Organization of code and data
-
-A *code artifact* is any piece of code (whether in R, bash, LaTeX, or something else). A *data artifact* is any file output by a code artifact. There are a few different types of code and data artifacts.
+# Types of data and code artifacts
 
 **Data artifacts:**
 
 * *Datasets.* A dataset is any representation of the data produced by a biological experiment (e.g. a gene-by-cell expression matrix). Note that this category includes real datasets only and therefore excludes simulated data.
 * *Results.* A result is any data artifact that is neither a dataset nor a report (see below). Usually, results are obtained by analyzing datasets. In the context of simulation experiments, both the simulated data itself and the results of its analysis are considered results. 
-* *Reports.* A report is a PDF document generated to communicate results, whether internally (as a progress report) or externally (as a manuscript).
+* *Reports.* A report is a PDF document communicating results, whether internally (as a progress report) or externally (as a manuscript).
 
 **Code artifacts:**
 
 * *Import code.* Import code is any code that either downloads data artifacts from the web (usually datasets or results) or processes these data artifacts into analysis-ready format. 
-* *Utility code.* Utility code is any code that 
-* *Method code.*
-* *Analysis code.*
-* *Communication code.*
+* *Utility code.* Utility code is any code that is useful across projects or datasets, and is therefore not associated with a specific project or dataset.
+* *Method code.* Method code is general code that inputs a dataset and outputs a result, intended for use both internally and externally.
+* *Analysis code.* Analysis code is any project-specific code operating on specific processed data artifacts and outputting results.
+* *Communication code.* Communication code is any project-specific code operating on results and outputting a report.
 
-
-# Organization of projects
-
-The schematic below illustrates the organization of the code and data in the Katsevich Lab.
+# Schematic
 
 ![](https://github.com/Katsevich-Lab/lab-resources/blob/main/images/lab-organization.png)
