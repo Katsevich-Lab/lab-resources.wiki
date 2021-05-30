@@ -26,5 +26,5 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 
 ## Acknowledgments
 
-A huge thank you to everyone who helped set up this infrastructure. Special thanks to Hugh MacMullan from the Wharton Research Computing team and to Tim Barry from the lab!
+A huge thank you to Hugh MacMullan from the Wharton Research Computing team and Tim Barry from the lab for helping set up this infrastructure.
 
