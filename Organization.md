@@ -6,7 +6,7 @@ The main organizational units are *projects*, which (hopefully) each lead to man
 
 * *Datasets.* A dataset is any representation of the data produced by a biological experiment (e.g. a gene-by-cell expression matrix). Note that this category includes real datasets only and therefore excludes simulated data.
 * *Results.* A result is any data artifact that is neither a dataset nor a report (see below). Usually, results are obtained by analyzing datasets. In the context of simulation experiments, both the simulated data itself and the results of its analysis are considered results. 
-* *Reports.* A report is a PDF document communicating results, whether internally (as a progress report) or externally (as a manuscript).
+* *Reports.* A report is a document communicating results, whether internally (as a progress report) or externally (as a manuscript).
 
 **Code artifacts:**
 
