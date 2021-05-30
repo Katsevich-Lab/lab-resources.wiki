@@ -10,9 +10,9 @@ The main organizational units are *projects*, which (hopefully) each lead to man
 
 **Code artifacts:**
 
-* *Import code.* Import code is any code that either downloads data artifacts from the web (usually datasets or results) or processes these data artifacts into analysis-ready format. 
 * *Utility code.* Utility code is any code that is useful across projects or datasets, and is therefore not associated with a specific project or dataset.
 * *Method code.* Method code is general code that inputs a dataset and outputs a result, intended for use both internally and externally.
+* *Import code.* Import code is any code that either downloads data artifacts from the web (usually datasets or results) or processes these data artifacts into analysis-ready format. 
 * *Analysis code.* Analysis code is any project-specific code operating on specific processed data artifacts and outputting results.
 * *Communication code.* Communication code is any project-specific code operating on results and outputting a report.
 
