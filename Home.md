@@ -23,3 +23,8 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 **Code.** All code is version-controlled and pushed to Github. The lab member leading each project creates a Github repository for the project under their own account, with other lab members potentially contributing either directly or via pull request. Computational lab resources, like code to download and process datasets, are housed at the Katsevich Lab [Github repository](https://github.com/Katsevich-Lab).
 
 **Papers.** Papers (written by others) are organized under the Katsevich Lab [Mendeley group](https://www.mendeley.com/reference-manager/library/groups/private/9c193b1c-f83e-3657-849e-aa9a7c054701/all-references/). Each paper is tagged with a set of relevant topics, as well as the names of any lab members that paper is directly relevant to. Lab members should feel free to add papers to the group Mendeley.
+
+## Acknowledgments
+
+A huge thank you to everyone who helped contribute to setting up this infrastructure. Special thanks to Hugh MacMullan from the Wharton Research Computing team and to Tim Barry from the lab!
+
