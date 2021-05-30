@@ -4,3 +4,7 @@
 * [Git and Github](https://kbroman.org/github_tutorial/)
 * [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r)
 * [Unix](https://matt.might.net/articles/basic-unix/)
+* Running a numerical simulation
+* Creating a personal website
+* Creating a figure for a paper
+* Creating a report using R Markdown
