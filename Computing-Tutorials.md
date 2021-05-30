@@ -1,9 +1,9 @@
-* [Creating an R package](https://amspector100.github.io/packageguidelines/)
-* [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html)
+* [Creating an R package](https://amspector100.github.io/packageguidelines/) (by Asher Spector)
+* [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html) (`pdgdown` documentation)
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
-* [Git and Github](https://kbroman.org/github_tutorial/)
-* [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r)
-* [Unix](https://matt.might.net/articles/basic-unix/)
+* [Git and Github](https://kbroman.org/github_tutorial/) (by Karl Broman)
+* [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r) (by DataCamp)
+* [Unix](https://matt.might.net/articles/basic-unix/) (by Matt Might)
 * Running a numerical simulation
 * Creating a personal website
 * Creating a figure for a paper
