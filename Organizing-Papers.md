@@ -2,15 +2,22 @@ We use Mendeley to organize papers and create LaTeX bibliography files. Mendeley
 
 # Desktop interface
 
-The interface has several key components. In the middle pane, papers are listed by author, title, publication year, and journal. The full bibliographic details are listed in the pane at the right. The pane in the bottom left shows a list of *tags*; more on this below. 
+The interface has several key components. In the middle pane, papers are listed by author, title, publication year, and journal. The full bibliographic details are listed in the pane at the right. The pane in the bottom left shows a list of *tags*; more on these below. 
 
 ![](https://github.com/Katsevich-Lab/lab-resources/blob/main/images/Mendeley.png)
 
 # Importing papers
 
+The best way to import a paper into Mendeley is by dragging-and-dropping a PDF into the desktop app. Mendeley will then automatically scrape the bibliographic information from the PDF and populate the corresponding fields. Sometimes it makes small mistakes that can be easily fixed by hand. Another way of importing references into Mendeley is by directly importing a .bib file.
+
 # Organizing papers
+
+The best way to organize papers in Mendeley is through *tags*, short keywords relevant to the paper. Each paper can be associated with multiple tags. In the example above, Rob Tibshirani's lasso paper is tagged with "Lasso", "canonical", and "high-dimensional regression". I recommend you assign tags to papers immediately upon importing them to Mendeley. Tags can then be used to search for papers. For example, clicking on "high-dimensional regression" in the bottom left pane brings up all the papers relevant to that tag, as shown above. All papers containing two or more tags can also be searched for by command-clicking each desired tag. 
+
+# Storing paper PDFs
+
+As PDFs can be searched for and read directly through Mendeley, there is no need to actually keep track of the PDF files. Nevertheless, it's good to have a folder on your computer containing all these PDFs in an organized fashion. Luckily, Mendeley can do this for you through the "File Organizer" feature, which you can access through the "Preferences" menu. Check "Organize my files" and 
 
 # Creating bibliography files
 
-Many of the papers that are quite relevant to my work end up as references in my own papers. Until recently, I'd been pretty disorganized with managing all of these references. I had multiple overlapping bib files going on, with no organization to them, and the PDFs for the papers floated around in a variety of folders on my computer. To painlessly handle all of the above tasks, I now use [Mendeley](https://www.mendeley.com/). This free software gives a nice user interface for reading, organizing, and citing papers. Importing papers is a matter of dragging and dropping PDFs, and Mendeley usually automatically scrapes the citation details from the imported document. I use tags for organizing my papers, which works quite well. I use Mendeley to read papers as well, and it allows me to make highlights and notes while I'm at it. Finally, Mendeley automatically writes all the references to a bib file which LaTeX can read from, as usual. Below is an example of the interface (note the tags at the bottom left).
-
+Mendeley can automatically create LaTeX bibliography files, obviating the need to ever edit these files directly. 
