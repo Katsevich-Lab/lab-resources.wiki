@@ -1,6 +1,4 @@
-Data artifacts are classified by type, origin, status, and visibility.
-
-**Type.** The two types of data artifacts are datasets and results. A dataset is any representation of the data produced by a biological experiment (e.g. a gene-by-cell expression matrix). A result is any other data artifact, including the output from an analysis of a dataset (e.g. a list of p-values). Results also include simulated datasets and any derivatives thereof.
+Aside from their [types](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization), data artifacts are also classified by origin, status, and visibility.
 
 **Origin.** Data artifacts can have either external or internal origin. A data artifact (whether a dataset or a result) is said to have external origin if it was produced outside the lab and potentially reformatted by us.  A data artifact is said to have internal origin if it includes any nontrivial analysis (anything besides reformatting) done by us. 
 
@@ -22,5 +20,3 @@ Simulated dataset we created during the research phase of a project | result | i
 Results of applying a method to the simulated data, which we created during the research phase of a project | result | internal | -- | private
 Simulated dataset we reported in a manuscript | result | internal | -- | public
 Results of applying a method to the simulated data, which we reported in a manuscript | result | internal | -- | public
-
-Note that write-ups and figures are considered code artifacts rather than data artifacts.
