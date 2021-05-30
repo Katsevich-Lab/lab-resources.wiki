@@ -1,5 +1,5 @@
 * [Creating an R package](https://amspector100.github.io/packageguidelines/) (by Asher Spector)
-* [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html) (`pdgdown` documentation)
+* [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html) (`pkgdown` documentation)
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
 * [Git and Github](https://kbroman.org/github_tutorial/) (by Karl Broman)
 * [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r) (by DataCamp)
