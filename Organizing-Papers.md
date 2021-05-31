@@ -16,8 +16,10 @@ The best way to organize papers in Mendeley is through *tags*, short keywords re
 
 # Storing paper PDFs
 
-As PDFs can be searched for and read directly through Mendeley, there is no need to actually keep track of the PDF files. Nevertheless, it's good to have a folder on your computer containing all these PDFs in an organized fashion. Luckily, Mendeley can do this for you through the "File Organizer" feature, which you can access through the "Preferences" menu. Check "Organize my files" and 
+As PDFs can be searched for and read directly through Mendeley, there is no need to actually keep track of the PDF files. Nevertheless, it's good to have a folder on your computer containing all these PDFs in an organized fashion. Luckily, Mendeley can do this for you through the "File Organizer" feature, which you can access through the "Preferences" menu. Check "Organize my files" and specify a path for Mendeley to store all the PDFs. You can see what this looks like under [papers/](https://github.com/Katsevich-Lab/lab-resources/tree/main/sample-dir-structure/papers) in the sample directory structure.
 
 # Creating bibliography files
 
-Mendeley can automatically create LaTeX bibliography files, obviating the need to ever edit these files directly. 
+Mendeley can automatically create LaTeX bibliography files, obviating the need to ever edit these files directly. To enable this feature, go to "Preferences" and this time click "BibTeX". In the resulting menu, click "Enable BibTeX syncing." 
+
+To facilitate sharing bibliographies for papers we write, each paper will have a corresponding Mendeley group under the same name. 
