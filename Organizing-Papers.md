@@ -1,4 +1,4 @@
-We use Mendeley to organize papers and create LaTeX bibliography files. Mendeley is both a cloud service (like Github or Box) and a Desktop app. 
+We use Mendeley to organize papers and create LaTeX bibliography files. Mendeley is both a cloud service (like Github or Box) and a desktop app. 
 
 # Desktop interface
 
