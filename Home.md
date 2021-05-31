@@ -12,7 +12,7 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 
 **Portability.** Our code needs to be run across many machines. We ourselves work sometimes on our laptops and sometimes on one or more computer clusters available to us. Other people run our code on their own machines, either to reproduce our results or to apply our methods to their data. We therefore must always keep portability in mind, e.g. by avoiding absolute file paths or by testing our code on multiple machines.
 
-**Centralization.** Because our code and data live in multiple places, it's important to make sure these artifacts remain synchronized. To this end, each artifact we work with has a central location in the cloud. Data is synchronized to the Katsevich Lab Box, code is synchronized to Github (either the Katsevich Lab Github or lab members' individual accounts), and papers are synchronized to project-specific groups on Mendeley.
+**Synchronization.** Because our code and data live in multiple places, it's important to make sure these artifacts remain synchronized. To this end, each artifact we work with has a central location in the cloud. Data is synchronized to the Katsevich Lab Box, code is synchronized to Github (either the Katsevich Lab Github or lab members' individual accounts), and papers are synchronized to project-specific groups on Mendeley.
 
 **Scalability.** Genomics data are growing increasingly large, as is the computational cost of analyzing them. We are mindful of these computational challenges and strive to develop efficient software and data structures. For example, we work with sparse and/or out-of-memory representations of our data and employ high performance parallel computing paradigms for computation. 
 
