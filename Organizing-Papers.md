@@ -20,6 +20,4 @@ As PDFs can be searched for and read directly through Mendeley, there is no need
 
 # Creating bibliography files
 
-Mendeley can automatically create LaTeX bibliography files, obviating the need to ever edit these files directly. To enable this feature, go to "Preferences" and this time click "BibTeX". In the resulting menu, click "Enable BibTeX syncing." 
-
-To facilitate sharing bibliographies for papers we write, each paper will have a corresponding Mendeley group under the same name. 
+Mendeley can automatically create LaTeX bibliography files, obviating the need to edit these files directly. Furthermore, Mendeley's *group* feature allows sets of papers--and therefore bibliographies--to be shared among lab members. Each project in our lab has a corresponding Mendeley group under the same name. See the groups listed in the top left panel of the interface example above. To enable automatic bibliography generation, go to "Preferences" and click "BibTeX". In the resulting menu, click "Enable BibTeX syncing." You will need to specify a path for Mendeley to write your BibTeX file. To this end, create a folder called .bib_files in your home directory and give this path to Mendeley. Next, select "Create one BibTeX file per group". With this set of choices, each lab member on a given project will have the same bib file in the same location on their machines, e.g. "~/.bib_files/glmeiv.bib". Each lab member on a given project can then add papers to the Mendeley group and everything will remain synchronized. 
