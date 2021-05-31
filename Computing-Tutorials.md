@@ -8,3 +8,9 @@
 * Creating a personal website
 * Creating a figure for a paper
 * Creating a report using R Markdown
+* Using a computer cluster
+* Processing a raw dataset
+* Writing a progress report
+* Building a pipeline to analyze a real dataset
+* Writing a manuscript
+* Revising a manuscript and writing a response to referees
