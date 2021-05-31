@@ -24,10 +24,8 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 # Set up computational tools
 
-**Install and set up the computational tools.** If you haven't already, install R, RStudio, git, and rclone. Then, [set up Git](https://kbroman.org/github_tutorial/pages/first_time.html) and [set up rclone](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone#installing-rclone).
-
-Try using `rclone` to push and pull some test files between your local machine and Box.
-
-**Set up a project repository on Github.** 
+**Install and set up the computational tools.** If you haven't already, install R, RStudio, git, and rclone. Then, [set up Git](https://kbroman.org/github_tutorial/pages/first_time.html) (if you haven't done so already) and [set up rclone](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone#installing-rclone). Try using `rclone` to push and pull some test files between your local machine and Box. If it doesn't already exist, set up a [project repository](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#code) on Github.
 
 # Set up a high performance computing environment (optional)
+
+Get an account on an HPC cluster, and repeat the above steps (setting up directories, config file, git, and rclone). If you don't already have an HPC account and/or haven't yet worked with a computer cluster, consult with Gene first.
