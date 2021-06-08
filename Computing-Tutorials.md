@@ -5,6 +5,7 @@
 * [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r) (by DataCamp)
 * [Unix](https://matt.might.net/articles/basic-unix/) (by Matt Might)
 * [Workflow systems](https://dib-lab.github.io/2020-workflows-paper/) (Lab for Data Intensive Biology at UC Davis)
+* Programming standards
 * Running a numerical simulation
 * Creating a personal website
 * Creating a figure for a paper
