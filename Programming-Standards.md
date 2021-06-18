@@ -1,6 +1,6 @@
 # General
 
-Code should be easily readable. This includes liberal commenting and transparent variable names. 
+Code should be easily readable. This includes liberal commenting and transparent variable names. Also, transparent filenames. 
 
 Modularize to avoid repeating code.
 
