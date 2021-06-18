@@ -8,6 +8,7 @@
 * [Programming standards](https://github.com/Katsevich-Lab/lab-resources/wiki/Programming-Standards)
 * Running a numerical simulation
 * Creating a personal website
+* Continuous integration
 * Creating a figure for a paper
 * Creating a report using R Markdown
 * Using a computer cluster
