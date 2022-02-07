@@ -4,8 +4,6 @@ Here's how to get up to speed if you're just starting out!
 
 **Join the Slack workspace.** Create a Slack account and download the Slack desktop client if you haven't already. Ask Gene to invite you to join the Slack workspace.
 
-**Join Box folders.** Create a Box account if you haven't already. Ask Gene to invite you to join the lab-wide Box folders and any project-specific Box folders.
-
 **Join the Github organization.** Create a Github account if you haven't already. Ask Gene to invite you to join the Github organization.
 
 **Join Mendeley group(s).** Create a Mendeley account and download the Mendeley desktop client if you haven't already. Ask Gene to invite you to join any relevant Mendeley groups.
