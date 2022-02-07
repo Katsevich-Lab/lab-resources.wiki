@@ -1,4 +1,4 @@
-Welcome to the Katsevich Lab! This wiki is (...or will eventually become) a comprehensive guide to how we manage everything from communication and computation to data and code. It is currently under construction and would benefit from your input! Please let me know if anything needs to be clarified, if anything is missing, and/or if you would like to contribute a section. 
+Welcome to the Katsevich Lab! This wiki is a guide to how we manage everything from communication and computation to data and code. It is currently under construction and would benefit from your input! Please let me know if anything needs to be clarified, if anything is missing, and/or if you would like to contribute a section. 
 
 Below are the mission of the lab, the principles guiding the lab's structures and processes, as well as the primary tools we use to keep track of everything.
 
