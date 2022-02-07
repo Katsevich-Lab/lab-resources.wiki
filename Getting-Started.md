@@ -14,7 +14,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 # Set up your directories
 
-**Organize your directories.** After having read [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code) and looked at the [sample directory structure](https://github.com/Katsevich-Lab/lab-resources/tree/main/sample-dir-structure), organize the directories on your local machine and on Box, including any Box directories Gene shared with you.
+**Organize your directories.** After having read [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code) and looked at the [sample directory structure](https://github.com/Katsevich-Lab/lab-resources/tree/main/sample-dir-structure), organize the directories on your local machine.
 
 **Set up project and data directories.** Create top-level directories on your local machine corresponding to each [project](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-our-projects) and [external paper](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-external-papers) relevant to you. Create counterparts of these directories on Box if Gene has not already created them and shared them with you. Note that all lower-level directories are created programmatically rather than by hand.
 
