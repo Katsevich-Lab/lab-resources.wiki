@@ -5,7 +5,8 @@ The main [organizational units](https://github.com/Katsevich-Lab/lab-resources/w
 **Data artifacts:**
 
 * *Datasets.* A dataset is any representation of the data produced by a biological experiment (e.g. a gene-by-cell expression matrix). Note that this category includes real datasets only and therefore excludes simulated data.
-* *Results.* A result is any data artifact that is neither a dataset nor a report (see below). Usually, results are obtained by analyzing datasets. In the context of simulation experiments, both the simulated data itself and the results of its analysis are considered results. 
+* *Results.* A result is any data artifact that is not a dataset, a figure, or a writeup (see below). Usually, results are obtained by analyzing datasets. In the context of simulation experiments, both the simulated data itself and the results of its analysis are considered results.
+* *Figures.* A figure results from processing results into a form that can be directly inserted into a writeup.
 * *Writeups.* A writeup is a document communicating results, whether internally (as a progress report) or externally (as a manuscript).
 
 **Code artifacts:**
