@@ -8,6 +8,8 @@ Here's how to get up to speed if you're just starting out!
 
 **Join Mendeley group(s).** Create a Mendeley account online, and ask Gene to invite you to join any relevant Mendeley groups.
 
+**Get a Wharton HPCC account.** Follow the instructions [online](https://research-it.wharton.upenn.edu/documentation/getting-an-account/) to get an HPCC account. 
+
 # Read the wiki
 
 Read through the "General", "Data and Code", and "Papers" sections of this wiki to get familiar with the lab infrastructure. Follow up with Gene (via Slack or Zoom) if you have any questions.
