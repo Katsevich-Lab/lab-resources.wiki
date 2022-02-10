@@ -20,8 +20,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up your config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts).
 
-**Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page]().
-
+**Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
 **Install and set up the computational tools.** If you haven't already, install R, RStudio, git, and rclone. Then, [set up Git](https://kbroman.org/github_tutorial/pages/first_time.html) (if you haven't done so already) and [set up rclone](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone#installing-rclone). Try using `rclone` to push and pull some test files between your local machine and Box. If it doesn't already exist, set up a [project repository](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#code) on Github.
 
