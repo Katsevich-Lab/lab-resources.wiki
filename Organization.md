@@ -15,7 +15,7 @@ The main [organizational units](https://github.com/Katsevich-Lab/lab-resources/w
 * *Method code.* Method code is general code that inputs a dataset and outputs a result, intended for use both internally and externally.
 * *Import code.* Import code is any code that either downloads data artifacts from the web (usually datasets or results) or processes these data artifacts into analysis-ready format. 
 * *Analysis code.* Analysis code is any project-specific code operating on specific processed data artifacts and outputting results.
-* *Communication code.* Communication code is any project-specific code operating on results and outputting a report.
+* *Communication code.* Communication code is any project-specific code operating on results and outputting figures or operating on figures and outputting a writeup.
 
 # Schematic
 
