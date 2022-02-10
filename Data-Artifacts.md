@@ -20,7 +20,7 @@ Simulated dataset we created during the research phase of a project | result | i
 Results of applying a method to the simulated data, which we created during the research phase of a project | result | internal | -- | private
 Simulated dataset we reported in a manuscript | result | internal | -- | public
 Results of applying a method to the simulated data, which we reported in a manuscript | result | internal | -- | public
-A figure generated for a progress report | result | internal | -- | private
-A figure generated for a manuscript | result | internal | -- | public
-A compiled progress report PDF | report | internal | -- | private
-A compiled manuscript | report | internal | -- | public
+A figure generated for a progress report | figure | internal | -- | private
+A figure generated for a manuscript | figure | internal | -- | public
+A compiled progress report PDF | writeup | internal | -- | private
+A compiled manuscript | writeup | internal | -- | public
