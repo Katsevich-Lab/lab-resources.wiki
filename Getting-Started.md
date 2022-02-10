@@ -26,6 +26,10 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Install and set up the computational tools.** If you haven't already, install R, RStudio, git, and rclone. Then, [set up Git](https://kbroman.org/github_tutorial/pages/first_time.html) (if you haven't done so already) and [set up rclone](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone#installing-rclone). Try using `rclone` to push and pull some test files between your local machine and Box. If it doesn't already exist, set up a [project repository](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#code) on Github.
 
-# Set up a high performance computing environment (optional)
+# Set up Wharton HPCC
+
+**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus.
+
+**Set up **
 
 Get an account on an HPC cluster, and repeat the above steps (setting up directories, config file, git, and rclone). If you don't already have an HPC account and/or haven't yet worked with a computer cluster, consult with Gene first.
