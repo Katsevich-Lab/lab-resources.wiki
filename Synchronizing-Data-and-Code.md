@@ -4,7 +4,7 @@ All code artifacts are version-controlled via `git` and synchronized to GitHub. 
 
 # Synchronizing data
 
-Just like code is synchronized to the cloud (Github) using `git`, data is synchronized to the cloud (HPCC) using the command-line tool `rsync`. In order to push a file from local to HPCC, type the following command:
+Just like code is synchronized to the cloud (GitHub) using `git`, data is synchronized to the cloud (HPCC) using the command-line tool `rsync`. In order to push a file from local to HPCC, type the following command:
 
 ```
 rsync -avP $LOCAL_DIR_NAME $REMOTE_DIR_NAME
