@@ -1,4 +1,4 @@
-Aside from their [types](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization), code artifacts are also classified by scope, format, and visibility. Note that all code artifacts we keep track of have internal origin. While we use external code as well, there is no need for us to keep track of it within our system.
+Aside from their [types](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization#types-of-data-and-code-artifacts), code artifacts are also classified by scope, format, and visibility. Note that all code artifacts we keep track of have internal origin. While we use external code as well, there is no need for us to keep track of it within our system.
 
 **Scope.** The scope of a code artifact refers to the organizational units (i.e. papers) it is relevant to. A code artifact can have project-specific scope (analysis and communication code), external paper-specific scope (import code), and general scope (methods and utilities). 
 
