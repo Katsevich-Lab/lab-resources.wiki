@@ -49,5 +49,9 @@ to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then creat
 
 **Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
 
-**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/.research_config) to `~/.research_config` on HPCC.
+**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/.research_config) to `~/.research_config` on HPCC. Then, add the line 
+```
+source ~/.research_config 
+```
+to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
 
