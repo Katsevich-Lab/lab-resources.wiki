@@ -38,6 +38,10 @@ to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then creat
 
 **Install and set up git.** If you haven't already, install and set up git by following [these instructions](https://kbroman.org/github_tutorial/pages/first_time.html).
 
+**Clone relevant repositories** onto your local machine by navigating in the Terminal to the directory where you'd like code to be and running commands like 
+```
+git clone git@github.com:Katsevich-Lab/symcrt-project.git
+```
 
 # Set up Wharton HPCC
 
@@ -55,3 +59,7 @@ source ~/.research_config
 ```
 to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
 
+**Clone relevant repositories** onto HPCC by navigating at the command line to the directory where you'd like code to be and running commands like 
+```
+git clone git@github.com:Katsevich-Lab/symcrt-project.git
+```
