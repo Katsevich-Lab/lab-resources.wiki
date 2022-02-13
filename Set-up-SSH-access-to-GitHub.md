@@ -2,7 +2,7 @@ Open a web browser and navigate to [https://github.com/settings/keys](https://gi
 ```
 cat ~/.ssh/id_rsa.pub
 ```
-in your Terminal, and then copy-and-paste the resulting string into the `Key` box on GitHub. Then click `Add SSH key`. To test whether you have successfully set up SSH access to GitHub, go back to your Terminal and type
+at the command line of the machine you want to set up, and then copy-and-paste the resulting string into the `Key` box on GitHub. Then click `Add SSH key`. To test whether you have successfully set up SSH access to GitHub, go back to your Terminal and type
 ```
 ssh -T git@github.com
 ```
