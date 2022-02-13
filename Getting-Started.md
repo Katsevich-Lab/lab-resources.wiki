@@ -20,7 +20,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up project and data directories.** Create top-level directories on your local machine corresponding to each [project](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-our-projects) and [external paper](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-external-papers) relevant to you. Note that all lower-level directories are created programmatically rather than by hand.
 
-**Set up your config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). Then, add the line 
+**Set up your local config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). Then, add the line 
 ```
 source ~/.research_config 
 ```
@@ -48,3 +48,6 @@ to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then creat
 **Generate an SSH key** without a passphrase (and therefore no need to cache the passphrase) by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
 
 **Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
+
+**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/.research_config) to `~/.research_config` on HPCC.
+
