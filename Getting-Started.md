@@ -28,28 +28,9 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [TeXstudio](https://www.texstudio.org/).
 
-**Generate an SSH key.** Check whether you already have an SSH key by typing `ls ~/.ssh` in the Terminal and seeing whether are files named `id_rsa` and `id_rsa.pub`. If not, generate an SSH key by typing 
-```
-ssh-keygen
-``` 
-at the Terminal. Press enter when prompted with `Enter file in which to save the key` to choose the default, and then type a passphrase when prompted with `Enter passphrase (empty for no passphrase)`. Next, create a file called `config` in the directory `~/.ssh` with the contents
-```
- Host *
-  AddKeysToAgent yes
-  UseKeychain yes
-  IdentityFile ~/.ssh/id_rsa
-```
-The purpose of this step is to have the MacOS keychain store your SSH key passphrase.
+**Generate an SSH key.** Generate an SSH key with a passphrase and set up your MacOS Keychain to cache your passphrase by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
 
-**Set up SSH access to GitHub.** Open a web browser and navigate to [https://github.com/settings/keys](https://github.com/settings/keys). Click the green button `New SSH key`. Create a title for your SSH key, like "My MacBook Pro". To get the key itself, type 
-```
-cat ~/.ssh/id_rsa.pub
-```
-in your Terminal, and then copy-and-paste the resulting string into the `Key` box on GitHub. Then click `Add SSH key`. To test whether you have successfully set up SSH access to GitHub, go back to your Terminal and type
-```
-ssh -T git@github.com
-```
-If successful, you should see a message like `Hi ekatsevi! You've successfully authenticated, but GitHub does not provide shell access.`.
+**Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
 
 **Install and set up git.** If you haven't already, install and set up git by following [these instructions](https://kbroman.org/github_tutorial/pages/first_time.html).
 
