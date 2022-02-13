@@ -6,6 +6,7 @@
 * [Unix](https://matt.might.net/articles/basic-unix/) (by Matt Might)
 * [Workflow systems](https://dib-lab.github.io/2020-workflows-paper/) (Lab for Data Intensive Biology at UC Davis)
 * [Programming standards](https://github.com/Katsevich-Lab/lab-resources/wiki/Programming-Standards)
+* [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
 * Running a numerical simulation
 * Creating a personal website
 * Continuous integration
