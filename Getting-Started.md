@@ -24,7 +24,35 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
-**Install and set up the computational tools.** If you haven't already, install R, RStudio, git, and rclone. Then, [set up Git](https://kbroman.org/github_tutorial/pages/first_time.html) (if you haven't done so already) and [set up rclone](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone#installing-rclone). Try using `rclone` to push and pull some test files between your local machine and Box. If it doesn't already exist, set up a [project repository](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#code) on Github.
+**Install R and RStudio.** If you don't already have R or RStudio, follow the instructions [here](https://www.rstudio.com/products/rstudio/download/). 
+
+**Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [TeXstudio](https://www.texstudio.org/).
+
+**Generate an SSH key.** Check whether you already have an SSH key by typing `ls ~/.ssh` in the Terminal and seeing whether are files named `id_rsa` and `id_rsa.pub`. If not, generate an SSH key by typing 
+```
+ssh-keygen
+``` 
+at the Terminal. Press enter when prompted with `Enter file in which to save the key` to choose the default, and then type a passphrase when prompted with `Enter passphrase (empty for no passphrase)`. Next, create a file called `config` in the directory `~/.ssh` with the contents
+```
+ Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_rsa
+```
+The purpose of this step is to have the MacOS keychain store your SSH key passphrase.
+
+**Set up SSH access to GitHub.** Open a web browser and navigate to [https://github.com/settings/keys](https://github.com/settings/keys). Click the green button `New SSH key`. Create a title for your SSH key, like "My MacBook Pro". To get the key itself, type 
+```
+cat ~/.ssh/id_rsa.pub
+```
+in your Terminal, and then copy-and-paste the resulting string into the `Key` box on GitHub. Then click `Add SSH key`. To test whether you have successfully set up SSH access to GitHub, go back to your Terminal and type
+```
+ssh -T git@github.com
+```
+If successful, you should see a message like `Hi ekatsevi! You've successfully authenticated, but GitHub does not provide shell access.`.
+
+**Install and set up git.** If you haven't already, install and set up git by following [these instructions](https://kbroman.org/github_tutorial/pages/first_time.html).
+
 
 # Set up Wharton HPCC
 
