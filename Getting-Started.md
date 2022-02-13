@@ -30,6 +30,8 @@ to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then creat
 
 **Install R and RStudio.** If you don't already have R or RStudio, follow the instructions [here](https://www.rstudio.com/products/rstudio/download/). 
 
+**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.Rprofile) to your home directory.
+
 **Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [TeXstudio](https://www.texstudio.org/).
 
 **Generate an SSH key.** Generate an SSH key with a passphrase and set up your MacOS Keychain to cache your passphrase by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
@@ -58,6 +60,8 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 source ~/.research_config 
 ```
 to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
+
+**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.Rprofile) to your home directory.
 
 **Clone relevant repositories** onto HPCC by navigating to `~/code` via 
 ```
