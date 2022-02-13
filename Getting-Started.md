@@ -39,14 +39,8 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus.
 
-**Set up password-less access to HPCC.** Copy your SSH public key to Wharton HPCC by typing
-```
-ssh-copy-id username@hpcc.wharton.upenn.edu
-```
-at the Terminal of your local machine and then entering your HPCC login credentials. At this point, you should be able to SSH into HPCC without entering your password; try it out by typing
-```
-ssh username@hpcc.wharton.upenn.edu
-```
-at the Terminal of your local machine.
+**Set up password-less access to HPCC** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC).
 
-Get an account on an HPC cluster, and repeat the above steps (setting up directories, config file, git, and rclone). If you don't already have an HPC account and/or haven't yet worked with a computer cluster, consult with Gene first.
+**Generate an SSH key** without a passphrase (and therefore no need to cache the passphrase) by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
+
+**Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
