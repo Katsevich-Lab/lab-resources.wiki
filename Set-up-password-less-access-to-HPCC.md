@@ -1,4 +1,6 @@
-Copy your SSH public key to Wharton HPCC by typing
+These instructions assume you have already [generated an SSH key on your local machine](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
+
+Copy your SSH public key from your local machine to Wharton HPCC by typing
 ```
 ssh-copy-id username@hpcc.wharton.upenn.edu
 ```
