@@ -1,4 +1,4 @@
-Aside from their [types](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization), data artifacts are also classified by origin, status, and visibility.
+Aside from their [types](https://github.com/Katsevich-Lab/lab-resources/wiki/Organization#types-of-data-and-code-artifacts), data artifacts are also classified by origin, status, and visibility.
 
 **Origin.** Data artifacts can have either external or internal origin. A data artifact (whether a dataset or a result) is said to have external origin if it was produced outside the lab and potentially reformatted by us.  A data artifact is said to have internal origin if it includes any nontrivial analysis (anything besides reformatting) done by us. 
 
