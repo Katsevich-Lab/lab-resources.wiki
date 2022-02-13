@@ -20,7 +20,11 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up project and data directories.** Create top-level directories on your local machine corresponding to each [project](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-our-projects) and [external paper](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#data-artifacts-from-external-papers) relevant to you. Note that all lower-level directories are created programmatically rather than by hand.
 
-**Set up your config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). ADD LINE TO BASH_PROFILE
+**Set up your config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). Then, add the line 
+```
+source ~/.research_config 
+```
+to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
 
 **Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
