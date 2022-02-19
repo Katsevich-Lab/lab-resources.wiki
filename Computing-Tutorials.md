@@ -9,6 +9,7 @@
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
 * [Set up SSH access to GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub)
 * [Set up password-less access to HPCC](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC)
+* [Set up Terminal command history search](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search)
 * Running a numerical simulation
 * Creating a personal website
 * Continuous integration
