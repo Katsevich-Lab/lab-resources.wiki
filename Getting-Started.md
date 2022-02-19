@@ -44,6 +44,8 @@ to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then creat
 ```
 git clone git@github.com:Katsevich-Lab/symcrt-project.git
 ```
+**Set up Terminal command history search (optional but useful).** Follow [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search).
+
 
 # Set up Wharton HPCC
 
@@ -71,3 +73,5 @@ and then running commands like
 ```
 git clone git@github.com:Katsevich-Lab/symcrt-project.git
 ```
+
+**Set up Terminal command history search (optional but useful).** Follow [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search).
