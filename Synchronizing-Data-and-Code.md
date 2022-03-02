@@ -10,7 +10,7 @@ hpcc push SYMCRT
 ``` 
 and
 ```
-hpcc push SYMCRT
+hpcc pull SYMCRT
 ``` 
 Here, `SYMCRT` is an example of a data directory name, as defined in your config file. If you'd like to first see which files will be updated before actually doing the update, you can add the `dry-run` option at the end, e.g.
 ```
@@ -18,7 +18,7 @@ hpcc push SYMCRT --dry-run
 ``` 
 or
 ```
-hpcc push SYMCRT --dry-run
+hpcc pull SYMCRT --dry-run
 ``` 
 Optionally, see this [video tutorial](https://www.youtube.com/watch?v=qE77MbDnljA) if you'd like to learn more about `rsync`.
 
