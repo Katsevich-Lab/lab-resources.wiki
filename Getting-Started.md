@@ -26,7 +26,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 ```
 chsh -s /bin/bash
 ```
-from your Terminal.
+from your Terminal. Finally, set up Terminal command history search by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) (optional but useful).
 
 **Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
@@ -46,7 +46,6 @@ from your Terminal.
 ```
 git clone git@github.com:Katsevich-Lab/symcrt-project.git
 ```
-**Set up Terminal command history search (optional but useful).** Follow [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search).
 
 
 # Set up Wharton HPCC
