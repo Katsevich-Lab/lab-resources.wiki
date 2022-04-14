@@ -1,6 +1,6 @@
 # Synchronizing code
 
-All code artifacts are version-controlled via `git` and synchronized to GitHub. See [this tutorial](https://kbroman.org/github_tutorial/) if you need to brush up on `git` and GitHub.
+All code artifacts are version-controlled via `git` and synchronized to GitHub. See [this tutorial](https://kbroman.org/github_tutorial/) if you need to brush up on `git` and GitHub. Be sure to use the SSH protocol when cloning a Github repository.
 
 # Synchronizing data
 
