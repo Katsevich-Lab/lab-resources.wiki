@@ -1,4 +1,10 @@
-Please type the following commands in the Terminal to get Nextflow set up:
+Check whether you have Java version 8 or higher installed via
+```
+java -version
+```
+If not, install Java by following [these instructions](https://www.java.com/en/download/help/mac_install.html). 
+
+Next, type the following commands in the Terminal to get Nextflow set up:
 ```
 cd ~
 mkdir bin
