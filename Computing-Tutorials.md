@@ -12,6 +12,7 @@
 * [Set up Terminal command history search](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search)
 * [Install Nextflow locally](https://github.com/Katsevich-Lab/lab-resources/wiki/Install-Nextflow-locally)
 * [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
+* [Preparing high quality reports](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
 * Running a numerical simulation
 * Creating a personal website
 * Continuous integration
