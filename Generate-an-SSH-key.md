@@ -1,4 +1,4 @@
-Check whether you already have an SSH key by typing `ls ~/.ssh` at the command line and seeing whether are files named `id_rsa` and `id_rsa.pub`. If not, generate an SSH key by typing 
+Check whether you already have an SSH key by typing `ls ~/.ssh` at the command line and seeing whether are files named `id_ed25519` and `id_ed25519.pub`. If not, generate an SSH key by typing 
 ```
 ssh-keygen -t ed25519 -C "your_email@example.com"
 ``` 
@@ -9,6 +9,6 @@ If you are on MacOS, create a file called `config` in the directory `~/.ssh` wit
  Host *
   AddKeysToAgent yes
   UseKeychain yes
-  IdentityFile ~/.ssh/id_rsa
+  IdentityFile ~/.ssh/id_ed25519
 ```
 The purpose of this step is to have the MacOS keychain store your SSH key passphrase.
