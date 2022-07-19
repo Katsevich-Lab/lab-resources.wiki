@@ -19,3 +19,5 @@ Finally, either restart your Terminal window or source your `.bash_profile`:
 ```source ~/.bash_profile```
 
 To check whether you’ve installed Nextflow properly, you can type `nextflow run hello` to run a small “Hello World” pipeline.
+
+Note for HPCC: Symlink to Gene's config file via `ln -s /home/stat/ekatsevi/.nextflow/config /home/stat/<username>/.nextflow/config`
