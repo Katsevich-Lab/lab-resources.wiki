@@ -6,3 +6,4 @@
   * "By the inequality (17) we have..." (better) 
   * "By the conditional Markov inequality (17) we have..." (best)
 * Use macros for mathematical notation, like `\R` for `\mathbb R` or `\convdp` for `\overset{d,p} \longrightarrow`
+* Use `\citet{}` for citations that are not parenthetical and `\citep{}` for citations that are parenthetical.
