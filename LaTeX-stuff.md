@@ -8,3 +8,4 @@
 * Use macros for mathematical notation, like `\R` for `\mathbb R` or `\convdp` for `\overset{d,p} \longrightarrow`
 * Use `\citet{}` for citations that are not parenthetical and `\citep{}` for citations that are parenthetical.
 * Avoid using `$$...$$` for equations, as it does not allow adding a label. Use `\begin{equation*}...\end{equation*}` instead.
+* Use the `~` to avoid hanging theorem numbers, e.g. `Theorem~\ref{thm:clt}` rather than `Theorem \ref{thm:clt}`
