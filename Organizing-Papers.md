@@ -1,4 +1,4 @@
-We use Mendeley to organize papers and create LaTeX bibliography files. Mendeley is both a cloud service (like Github or Dropbox) and a desktop app. We prefer to use Mendeley Desktop rather than Mendeley Reference Manager, even though the latter has become the default option. The reason for this is that only the former allows automatic BibTeX syncing. Mendeley Desktop can be downloaded [here](https://www.mendeley.com/autoupdates/installers/1.19.3).
+We use Mendeley to organize papers and create LaTeX bibliography files. Mendeley is both a cloud service (like Github or Dropbox) and a desktop app. We prefer to use Mendeley Desktop rather than Mendeley Reference Manager, even though the latter has become the default option. The reason for this is that only the former allows automatic BibTeX syncing. Mendeley Desktop can be downloaded [here](https://www.mendeley.com/autoupdates/installers/1.19.3). Click the version under "Recommended for your system," rather than under "Current Downloads."
 
 # Desktop interface
 
