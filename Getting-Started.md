@@ -58,7 +58,7 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 
 **Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
 
-**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/.research_config) to `~/.research_config` on HPCC. Then, add the line 
+**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-HPCC/.research_config) to `~/.research_config` on HPCC. Then, add the line 
 ```
 source ~/.research_config 
 ```
