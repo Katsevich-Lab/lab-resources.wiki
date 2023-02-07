@@ -64,7 +64,7 @@ source ~/.research_config
 ```
 to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
 
-**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.Rprofile) to your home directory.
+**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-HPCC/.Rprofile) to your home directory.
 
 **Clone relevant repositories** onto HPCC by navigating to `~/code` via 
 ```
