@@ -22,7 +22,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up your local config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). 
 
-**Set up your Terminal.** If you do not have a file named `.bash_profile` in your home directory, then copy [.bash_profile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.bash_profile) there. Otherwise, paste the contents of the above file at the end of your existing `.bash_profile`. Make `bash` your default shell by executing the command
+**Set up your Terminal.** If you do not have a file named `.bash_profile` in your home directory, then copy [.bash_profile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.bash_profile) there. Otherwise, paste the contents of the above file at the end of your existing `.bash_profile`. Make `bash` your default shell by executing the command
 ```
 chsh -s /bin/bash
 ```
@@ -32,7 +32,7 @@ from your Terminal. Finally, set up Terminal command history search by following
 
 **Install R and RStudio.** If you don't already have R or RStudio, follow the instructions [here](https://www.rstudio.com/products/rstudio/download/). 
 
-**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.Rprofile) to your home directory.
+**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.Rprofile) to your home directory.
 
 **Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [TeXstudio](https://www.texstudio.org/).
 
