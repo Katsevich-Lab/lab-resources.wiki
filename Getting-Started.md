@@ -34,7 +34,7 @@ from your Terminal. Finally, set up Terminal command history search by following
 
 **Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.Rprofile) to your home directory.
 
-**Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [Visual Studio Code](https://mathjiajia.github.io/vscode-and-latex/).
+**Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/).
 
 **Generate an SSH key.** Generate an SSH key with a passphrase and set up your MacOS Keychain to cache your passphrase by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
 
