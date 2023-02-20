@@ -67,7 +67,7 @@ To be filled in. At this point, talk to Gene or Tim.
 
 * [R programming guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/r-programming-guidelines)
 * [LaTeX guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/latex-guidelines)
-* [Preparing high quality reports](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
+* [R Markdown report guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
 * Creating a LaTeX writeup
 * Creating an R Markdown writeup
 * Creating a personal website
