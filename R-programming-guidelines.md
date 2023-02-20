@@ -1,16 +1,26 @@
-# General
+# Code style and readability
 
-Code should be easily readable. This includes liberal commenting and transparent variable names. Also, transparent filenames. 
+Code style should follow the [tidyverse style guide](https://style.tidyverse.org/index.html). Note that the [styler](https://styler.r-lib.org/) R package can automatically style a piece of code, an entire file, or an entire R package. Your code should be liberally commented, and you should use informative variable names.
 
-Modularize to avoid repeating code.
+# DRY (don't repeat yourself)
 
-Hard-coded file paths should reside in the config files on each machine but nowhere else. 
+If you find yourself copying-and-pasting chunks of code and making minor modification to them, there is probably a better way. For example, you can wrap the code you're copying into a function.
 
-# Packages
+# No "magic numbers"
 
-All packages should pass `R CMD check`, usually run via `devtools::check()`. See [Automated checking chapter of the R Packages book](https://r-pkgs.org/r-cmd-check.html). *Should continuous integration be mandatory?*
+Any specific numbers your code relies on (e.g. target FDR level of 0.1, or 100 Monte Carlo replicates) should be given variable names, defined at the top of your script. Your code should therefore not have these "magic numbers" floating around. 
 
-Each function exported by a package should have a corresponding unit test implemented via `testthat`. 
+# Modularity
+
+Break up complex functions into modular pieces, i.e. define the complex function as a composition of simpler helper functions. This way, your code is easier to read, and you can debug the helper functions more easily.
+
+# Portability
+
+Any piece of code your write should be executable on anyone's computer. In particular, hard-coded file paths should reside in the config files on each machine but nowhere else. 
+
+# R packages should pass `R CMD check`
+
+Run the check via `devtools::check()`; see [Automated checking chapter of the R Packages book](https://r-pkgs.org/r-cmd-check.html).
 
 # Scripts
 
@@ -29,7 +39,3 @@ In general, strive to rely as little as possible on manual operations (e.g. movi
 ## Pull requests 
 
 Each Github repository has an owner, but lab members can contribute to repositories they do not own via pull request. Pull requests should be small and relatively frequent in order to avoid merging issues. When making a pull request, contributors must demonstrate that the code they added works. For packages, this involves writing unit tests to cover any added functionality as well as running `R CMD check`. For scripts, this involves demonstrating the script produces the correct output given a set of inputs. *How exactly to do this?* The repository owner is responsible for reviewing the pull request code and verifying that it works based on the provided tests.
-
-## Sharing code and data
-
-Code and data should only be shared via Github or Box. Avoid sending code or data via email or Slack. 
