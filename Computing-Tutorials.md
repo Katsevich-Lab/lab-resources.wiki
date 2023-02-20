@@ -15,7 +15,7 @@
 * Bash scripting
 * Programming in Nextflow
 
-# Doing
+# Lab-specific instructions
 * Creating a LaTeX writeup
 * Creating an R Markdown writeup
 * Creating a personal website
