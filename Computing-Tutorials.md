@@ -1,5 +1,5 @@
 * [VS Code + LaTeX + Docker](https://medium.com/@kombustor/vs-code-docker-latex-setup-f84128c6f790)
-* [Making nice LaTeX documents](https://github.com/Katsevich-Lab/lab-resources/wiki/LaTeX-stuff)
+* [Making nice LaTeX documents](https://github.com/Katsevich-Lab/lab-resources/wiki/making-nice-latex-documents)
 * [Creating an R package](https://amspector100.github.io/packageguidelines/) (by Asher Spector)
 * [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html) (`pkgdown` documentation)
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
