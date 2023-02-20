@@ -7,7 +7,8 @@
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)
 
 # Fundamental skills
-* R programming
+* [Language-agnostic programming principles](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977601832703681)
+* [R programming](https://adv-r.hadley.nz/)
 * Data manipulation in R
 * Data visualization in R
 * R package development
