@@ -12,7 +12,7 @@ Here's how to get up to speed if you're just starting out!
 
 # Read the wiki
 
-Read through the "General", "Data and Code", and "Papers" sections of this wiki to get familiar with the lab infrastructure. Follow up with Gene (via Slack or Zoom) if you have any questions.
+Read through the "General", "Data and Code", and "Papers" sections of this wiki to get familiar with the lab infrastructure. Follow up with Gene (via Slack or Zoom) if you have any questions. Read through the [computing tutorials](https://github.com/Katsevich-Lab/lab-resources/wiki/Computing-Tutorials) that are relevant to you.
 
 # Set up your laptop
 
