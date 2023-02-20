@@ -65,6 +65,7 @@ To be filled in. At this point, talk to Gene or Tim.
 <details>
     <summary>[Click to expand]</summary>
 
+* [R programming guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/r-programming-guidelines)
 * Creating a LaTeX writeup
 * Creating an R Markdown writeup
 * Creating a personal website
@@ -78,7 +79,6 @@ To be filled in. At this point, talk to Gene or Tim.
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
 
 * [Making nice LaTeX documents](https://github.com/Katsevich-Lab/lab-resources/wiki/making-nice-latex-documents)
-* [Programming standards](https://github.com/Katsevich-Lab/lab-resources/wiki/Programming-Standards)
 * [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
 * [Preparing high quality reports](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
 * Running a numerical simulation
