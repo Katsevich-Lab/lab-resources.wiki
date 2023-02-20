@@ -6,7 +6,7 @@
 * [Install Nextflow locally](https://github.com/Katsevich-Lab/lab-resources/wiki/Install-Nextflow-locally)
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)
 
-# Learning
+# Fundamental skills
 * R programming
 * Data manipulation in R
 * Data visualization in R
