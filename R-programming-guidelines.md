@@ -27,13 +27,3 @@ Run the check via `devtools::check()`; see [Automated checking chapter of the R 
 All results should be produced by writing scripts and then executing those scripts in their entirety. While pieces of the script can be run manually during development, run the entire script on the data when the time comes to actually produce a result. If an analysis consists of multiple script, make sure that any change to a script is propagated forward to the rest of the analysis, i.e. avoid using "stale" intermediate results files. Pipeline-building tools like Nextflow facilitate this.
 
 In general, strive to rely as little as possible on manual operations (e.g. moving files around by pointing-and-clicking, creating folders manually, downloading files manually, etc.), instead carrying out such operations programmatically. 
-
-# Scripts
-
-While the double colons `::` are required for R packages, they are also useful for avoiding namespace collisions in our scripts. Therefore, no packages except `tidyverse` should be loaded via `library()` in our scripts; instead invoke their functions using the double colons `::`. For example, to call the `pst` function from the `sn` package, use `sn::pst()`. Functions from `tidyverse` can be called as usual, without the double colons.
-
-# Collaboration
-
-## Pull requests 
-
-Each Github repository has an owner, but lab members can contribute to repositories they do not own via pull request. Pull requests should be small and relatively frequent in order to avoid merging issues. When making a pull request, contributors must demonstrate that the code they added works. For packages, this involves writing unit tests to cover any added functionality as well as running `R CMD check`. For scripts, this involves demonstrating the script produces the correct output given a set of inputs. *How exactly to do this?* The repository owner is responsible for reviewing the pull request code and verifying that it works based on the provided tests.
