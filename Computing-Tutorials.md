@@ -60,12 +60,6 @@ To be filled in. At this point, talk to Gene or Tim.
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
 
 * [Making nice LaTeX documents](https://github.com/Katsevich-Lab/lab-resources/wiki/making-nice-latex-documents)
-* [Creating an R package](https://amspector100.github.io/packageguidelines/) (by Asher Spector)
-* [Creating a website for an R package](https://pkgdown.r-lib.org/articles/pkgdown.html) (`pkgdown` documentation)
-* [Git and Github](https://kbroman.org/github_tutorial/) (by Karl Broman)
-* [Tidyverse](https://www.datacamp.com/community/tutorials/tidyverse-tutorial-r) (by DataCamp)
-* [Unix](https://matt.might.net/articles/basic-unix/) (by Matt Might)
-* [Workflow systems](https://dib-lab.github.io/2020-workflows-paper/) (Lab for Data Intensive Biology at UC Davis)
 * [Programming standards](https://github.com/Katsevich-Lab/lab-resources/wiki/Programming-Standards)
 * [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
 * [Preparing high quality reports](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
