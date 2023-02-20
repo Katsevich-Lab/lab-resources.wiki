@@ -39,6 +39,10 @@ For a first, brief introduction to Linux, read [this page](https://matt.might.ne
 
 Read Part IV of [The Linux Command Line: A Complete Introduction](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977534693303681).
 
+## Version control
+
+Read Chapters 1 and 2 of [Pro Git](https://git-scm.com/book/en/v2).
+
 ## Programming in Nextflow
 
 To be filled in. At this point, talk to Gene or Tim.
