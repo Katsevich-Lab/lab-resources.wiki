@@ -16,7 +16,7 @@ Break up complex functions into modular pieces, i.e. define the complex function
 
 # Portability
 
-Any piece of code your write should be executable on anyone's computer. In particular, hard-coded file paths should reside in the config files on each machine but nowhere else. 
+Any piece of code your write should be executable on anyone's computer. In particular, hard-coded file paths should reside in [.research_config](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts) files on each machine but nowhere else. You can access paths to data by calling the `.get_config_path()` function in [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.Rprofile).
 
 # R packages should pass `R CMD check`
 
