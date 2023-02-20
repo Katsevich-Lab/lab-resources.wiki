@@ -1,0 +1,1 @@
+At minimum, you should be familiar with Chapters 17-21 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
