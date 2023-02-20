@@ -68,24 +68,28 @@ To be filled in. At this point, talk to Gene or Tim.
 * [R programming guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/r-programming-guidelines)
 * [LaTeX guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/latex-guidelines)
 * [R Markdown report guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
-* Creating a LaTeX writeup
-* Creating an R Markdown writeup
-* Creating a personal website
-* 
+* [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
 
 </details>
 
 # Other
 
-# Archive
+<details>
+    <summary>[Click to expand]</summary>
+
+## Archive
 * [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
 
-* [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
+## To fill in
+* Nextflow programming
 * Running a numerical simulation
 * Continuous integration
 * Creating a figure for a paper
 * Using a computer cluster
 * Processing a raw dataset
+* Creating a personal website
 * Building a pipeline to analyze a real dataset
 * Writing a manuscript
 * Revising a manuscript and writing a response to referees
+
+</details>
