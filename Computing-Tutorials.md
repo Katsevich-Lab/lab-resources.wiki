@@ -1,5 +1,8 @@
 # Setup
 
+<details>
+    <summary>[Click to expand]</summary>
+
 The following operations need to be done just once (at least per computer).
 
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
@@ -9,9 +12,16 @@ The following operations need to be done just once (at least per computer).
 * [Install Nextflow locally](https://github.com/Katsevich-Lab/lab-resources/wiki/Install-Nextflow-locally)
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)
 
+</details>
+
 # Fundamental skills
 
+<details>
+    <summary>[Click to expand]</summary>
+
+
 ## Language-agnostic programming principles
+
 
 There are fundamental programming principles that apply to every language. These are described in the book [The Pragmatic Programmer](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977601832703681).
 
@@ -47,12 +57,20 @@ Read Chapters 1 and 2 of [Pro Git](https://git-scm.com/book/en/v2).
 
 To be filled in. At this point, talk to Gene or Tim.
 
+</details>
+
+
 # Lab-specific instructions
+
+<details>
+    <summary>[Click to expand]</summary>
+
 * Creating a LaTeX writeup
 * Creating an R Markdown writeup
 * Creating a personal website
 * 
 
+</details>
 
 # Other
 
