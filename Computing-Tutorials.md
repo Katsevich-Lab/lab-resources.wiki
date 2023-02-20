@@ -8,7 +8,11 @@
 
 # Fundamental skills
 * [Language-agnostic programming principles](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977601832703681)
-* [R programming](https://adv-r.hadley.nz/)
+
+## R programming
+
+At minimum, you should be familiar with Chapters 17-21 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
+
 * Data manipulation in R
 * Data visualization in R
 * R package development
