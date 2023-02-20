@@ -10,7 +10,8 @@
 * Data manipulation in R
 * Data visualization in R
 * R package development
-* Linux and bash scripting
+* Linux
+* Bash scripting
 * Programming in Nextflow
 
 # Doing
