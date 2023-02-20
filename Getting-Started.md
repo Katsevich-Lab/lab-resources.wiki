@@ -2,6 +2,9 @@ Here's how to get up to speed if you're just starting out!
 
 # Get plugged into the lab
 
+<details>
+    <summary>[Click to expand]</summary>
+
 **Join the Slack workspace.** Create a Slack account and download the Slack desktop client if you haven't already. Ask Gene to invite you to join the Slack workspace.
 
 **Join the Github organization.** Create a Github account if you haven't already. Ask Gene to invite you to join the Github organization.
@@ -10,11 +13,23 @@ Here's how to get up to speed if you're just starting out!
 
 **Get a Wharton HPCC account.** Follow the instructions [online](https://research-it.wharton.upenn.edu/documentation/getting-an-account/) to get an HPCC account. 
 
+</details>
+
+
 # Read the wiki
+
+<details>
+    <summary>[Click to expand]</summary>
 
 Read through the "General", "Data and Code", and "Papers" sections of this wiki to get familiar with the lab infrastructure. Follow up with Gene (via Slack or Zoom) if you have any questions. Read through the [computing tutorials](https://github.com/Katsevich-Lab/lab-resources/wiki/Computing-Tutorials) that are relevant to you.
 
+</details>
+
+
 # Set up your laptop
+
+<details>
+    <summary>[Click to expand]</summary>
 
 **Organize your directories.** After having read [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code) and looked at the [sample directory structure](https://github.com/Katsevich-Lab/lab-resources/tree/main/sample-dir-structure-local), organize the directories on your local machine.
 
@@ -47,8 +62,14 @@ from your Terminal. Finally, set up Terminal command history search by following
 git clone git@github.com:Katsevich-Lab/symcrt-project.git
 ```
 
+</details>
+
 
 # Set up Wharton HPCC
+
+<details>
+    <summary>[Click to expand]</summary>
+
 
 **Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus. You should see directories `data` and `code` in your home directory (if the `code` directory does not exist, then create it). The `data` directory is actually a link to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
 
@@ -76,3 +97,5 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 ```
 
 **Set up Terminal command history search (optional but useful).** Follow [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search).
+
+</details>
