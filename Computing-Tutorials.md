@@ -1,4 +1,7 @@
 # Setup
+
+The following operations need to be done just once (at least per computer).
+
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
 * [Set up SSH access to GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub)
 * [Set up password-less access to HPCC](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC)
@@ -7,18 +10,38 @@
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)
 
 # Fundamental skills
-* [Language-agnostic programming principles](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977601832703681)
+
+## Language-agnostic programming principles
+
+There are fundamental programming principles that apply to every language. These are described in the book [The Pragmatic Programmer](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977601832703681).
 
 ## R programming
 
 At minimum, you should be familiar with Chapters 17-21 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
 
-* Data manipulation in R
-* Data visualization in R
-* R package development
-* Linux
-* Bash scripting
-* Programming in Nextflow
+## Data import, wrangling, and manipulation in R
+
+We prefer the [tidyverse](https://www.tidyverse.org/) paradigm for data import, wrangling, and manipulation. Learn about these by reading Chapters 5 and 10-15 of [R for Data Science](https://r4ds.had.co.nz/index.html).
+
+## Data visualization in R
+
+We prefer [ggplot2](https://ggplot2.tidyverse.org/) (part of the tidyverse) for data visualization. Learn about this package by reading Chapter 3 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your ggplot2 skills further, read [the ggplot2 book](https://ggplot2-book.org/).
+
+## R package development
+
+For a good introduction to R package development, read Chapter 2 of [R packages](https://r-pkgs.org/). To build your package development skills further, read the whole book.
+ 
+## Linux
+
+For a first, brief introduction to Linux, read [this page](https://matt.might.net/articles/basic-unix/). For a somewhat more systematic introduction to the Linux shell, read Part I of [The Linux Command Line: A Complete Introduction](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977534693303681). To build your Linux skills further, read Parts II and III as well. 
+
+## Bash scripting
+
+Read Part IV of [The Linux Command Line: A Complete Introduction](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977534693303681).
+
+## Programming in Nextflow
+
+To be filled in. At this point, talk to Gene or Tim.
 
 # Lab-specific instructions
 * Creating a LaTeX writeup
