@@ -53,10 +53,6 @@ Read Part IV of [The Linux Command Line: A Complete Introduction](https://frankl
 
 Read Chapters 1 and 2 of [Pro Git](https://git-scm.com/book/en/v2).
 
-## Programming in Nextflow
-
-To be filled in. At this point, talk to Gene or Tim.
-
 </details>
 
 
