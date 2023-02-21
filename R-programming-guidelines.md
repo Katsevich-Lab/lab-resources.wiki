@@ -35,3 +35,7 @@ All necessary R packages should be loaded at the top of a script.
 # Choosing whether an R source file should be `.R` or `.Rmd`
 
 `.Rmd` files are for generating reports; all other R source files should be `.R` files.
+
+# Factoring code out of loops
+
+Include inside of loops only code that changes across iterations. If code does not change across iterations, then factor it out (i.e. run it prior to starting the loop).
