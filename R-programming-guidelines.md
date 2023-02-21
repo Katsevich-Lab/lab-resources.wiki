@@ -32,6 +32,6 @@ In general, strive to rely as little as possible on manual operations (e.g. movi
 
 All necessary R packages should be loaded at the top of a script.
 
-# Choosing whether an R source file should be a `.R` or `.Rmd` file
+# Choosing whether an R source file should be `.R` or `.Rmd`
 
 `.Rmd` files are for generating reports; all other R source files should be `.R` files.
