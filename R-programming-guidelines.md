@@ -27,3 +27,11 @@ Run the check via `devtools::check()`; see [Automated checking chapter of the R 
 All results should be produced by writing scripts and then executing those scripts in their entirety. While pieces of the script can be run manually during development, run the entire script on the data when the time comes to actually produce a result. If an analysis consists of multiple script, make sure that any change to a script is propagated forward to the rest of the analysis, i.e. avoid using "stale" intermediate results files. Pipeline-building tools like Nextflow facilitate this.
 
 In general, strive to rely as little as possible on manual operations (e.g. moving files around by pointing-and-clicking, creating folders manually, downloading files manually, etc.), instead carrying out such operations programmatically. 
+
+# Loading R packages
+
+All necessary R packages should be loaded at the top of a script.
+
+# Choosing whether an R source file should be a `.R` or `.Rmd` file
+
+`.Rmd` files are for generating reports; all other R source files should be `.R` files.
