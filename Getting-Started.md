@@ -79,13 +79,22 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 
 **Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
 
-**Create your HPCC config file.** Copy the contents of [this file](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-HPCC/.research_config) to `~/.research_config` on HPCC. Then, add the line 
+**Install Nextflow** if you need Nextflow for your work. To do so, execute the following lines on HPCC:
 ```
-source ~/.research_config 
+mkdir ~/bin
+cd ~/bin
+curl -s https://get.nextflow.io/ | bash
 ```
-to the end of `~/.bash_profile`. If `~/.bash_profile` does not exist, then create a new file containing the above line.
 
-**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-HPCC/.Rprofile) to your home directory.
+**Point your configuration files to Gene's.** Each user has several important configuration files on HPCC. You should define yours by simply pointing to Gene's by executing the following lines on HPCC (if you are curious, you can read about symbolic links [here](https://www.freecodecamp.org/news/symlink-tutorial-in-linux-how-to-create-and-remove-a-symbolic-link/).)
+
+```
+ln -sf /home/stat/ekatsevi/.inputrc ~/.inputrc
+ln -sf /home/stat/ekatsevi/.bashrc ~/.bashrc
+ln -sf /home/stat/ekatsevi/.nextflow/config ~/.nextflow/config
+ln -sf /home/stat/ekatsevi/.research_config ~/.nextflow/.research_config
+ln -sf /home/stat/ekatsevi/.Rprofile ~/.nextflow/.Rprofile
+```
 
 **Clone relevant repositories** onto HPCC by navigating to `~/code` via 
 ```
@@ -93,9 +102,7 @@ cd ~/code
 ```
 and then running commands like 
 ```
-git clone git@github.com:Katsevich-Lab/symcrt-project.git
+git clone git@github.com:Katsevich-Lab/symcrt2-project.git
 ```
-
-**Set up Terminal command history search (optional but useful).** Follow [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search).
 
 </details>
