@@ -71,7 +71,7 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
     <summary>[Click to expand]</summary>
 
 
-**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus. You should see directories `data` and `code` in your home directory (if the `code` directory does not exist, then create it). The `data` directory is actually a link to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
+**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus. You should see directories `data` and `code` in your home directory (if the `code` directory does not exist, then create it via `mkdir ~/code`). The `data` directory is actually a link to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
 
 **Set up password-less access to HPCC** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC).
 
