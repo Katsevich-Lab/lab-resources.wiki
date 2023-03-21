@@ -73,6 +73,8 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 
 **Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus. You should see directories `data` and `code` in your home directory (if the `code` directory does not exist, then create it via `mkdir ~/code`). The `data` directory is actually a link to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
 
+**Get onto a compute node.** When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the terminal.
+
 **Set up password-less access to HPCC** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC).
 
 **Generate an SSH key** without a passphrase (and therefore no need to cache the passphrase) by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
