@@ -43,7 +43,7 @@ For a good introduction to R package development, read Chapter 2 of [R packages]
  
 ## Linux
 
-For a first, brief introduction to Linux, read [this page](https://matt.might.net/articles/basic-unix/). For a somewhat more systematic introduction to the Linux shell, read Part I of [The Linux Command Line: A Complete Introduction](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977534693303681). To build your Linux skills further, read Parts II and III as well. 
+For a first, brief introduction to Linux, read [this page](https://matt.might.net/articles/basic-unix/) and then [this page](https://matt.might.net/articles/settling-into-unix/). For a somewhat more systematic introduction to the Linux shell, read Part I of [The Linux Command Line: A Complete Introduction](https://franklin.library.upenn.edu/catalog/FRANKLIN_9977534693303681). To build your Linux skills further, read Parts II and III as well. 
 
 ## Bash scripting
 
