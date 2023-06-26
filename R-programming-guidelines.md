@@ -2,6 +2,18 @@
 
 Code style should follow the [tidyverse style guide](https://style.tidyverse.org/index.html). Note that the [styler](https://styler.r-lib.org/) R package can automatically style a piece of code, an entire file, or an entire R package. Your code should be liberally commented, and you should use informative variable names.
 
+# Include argument names in function calls
+
+R does not force you to include the names of function arguments if you supply them in the correct order, as in the following code:
+```
+rbinom(3, 1, 0.5)
+``` 
+Although it is not required, including function argument names improves code readability and reduces the risk of error:
+```
+rbinom(n = 3, size = 1, prob = 0.5)
+```
+
+
 # DRY (don't repeat yourself)
 
 If you find yourself copying-and-pasting chunks of code and making minor modification to them, there is probably a better way. For example, you can wrap the code you're copying into a function.
