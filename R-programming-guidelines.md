@@ -12,6 +12,7 @@ Although it is not required, including function argument names improves code rea
 ```
 rbinom(n = 3, size = 1, prob = 0.5)
 ```
+This point is particularly relevant for function calls with many arguments; many single-argument function calls have self-explanatory arguments whose names need not be included (e.g. `as.matrix()`).
 
 # Use existing functionality rather than re-implementing it
 
