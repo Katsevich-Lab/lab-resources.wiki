@@ -14,6 +14,10 @@ Any specific numbers your code relies on (e.g. target FDR level of 0.1, or 100 M
 
 Data manipulation operations can be somewhat complicated, and are therefore prone to errors. To avoid this, data manipulation code should be as transparent and easy-to-read as possible. To facilitate this, I strongly recommend storing data in [tidy form](https://r4ds.had.co.nz/tidy-data.html) and manipulating it using [`dplyr`](https://r4ds.had.co.nz/transform.html) and [`tidyr`](https://r4ds.had.co.nz/tidy-data.html). For example, [`dplyr` grouped summaries](https://r4ds.had.co.nz/transform.html#grouped-summaries-with-summarise) are much more readable than `apply` operations on matrices. In certain situations, you might need to use matrices or arrays to store data. Index into these data structures using row and column names (e.g. `results["fdr", "knockoffs"]`) rather than indices (e.g. `results[2,4]`). Then, transform to tidy tibbles prior to manipulations (`reshape2::melt()` is useful for this).
 
+# Vectorization
+
+Leverage the speed and transparency of vectorized operations; see more [here](https://bookdown.org/rdpeng/rprogdatascience/vectorized-operations.html).
+
 # Modularity
 
 Break up complex functions into modular pieces, i.e. define the complex function as a composition of simpler helper functions. This way, your code is easier to read, and you can debug the helper functions more easily.
