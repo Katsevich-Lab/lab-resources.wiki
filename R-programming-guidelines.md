@@ -13,6 +13,9 @@ Although it is not required, including function argument names improves code rea
 rbinom(n = 3, size = 1, prob = 0.5)
 ```
 
+# Use existing functionality rather than re-implementing it
+
+Certain operations are possible to carry out in R by calling an existing function. In such cases, doing so is better than writing your own code to carry out such operations. Indeed, existing functions are usually more thoroughly tested and more efficient than code you would write from scratch. Furthermore, using a built-in function saves you time and makes your code more readable.
 
 # DRY (don't repeat yourself)
 
