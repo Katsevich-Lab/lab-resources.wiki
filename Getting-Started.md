@@ -71,9 +71,19 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
     <summary>[Click to expand]</summary>
 
 
-**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus. You should see directories `data` and `code` in your home directory (if the `code` directory does not exist, then create it via `mkdir ~/code`). The `data` directory is actually a link to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
+**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus.
 
 **Log onto HPCC and get onto a compute node.** Log onto HPCC by typing `ssh <username>@hpcc.wharton.upenn.edu` in your laptop's Terminal. When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the terminal.
+
+**Create `data` and `code` directories.** Create your `code` directory by typing the following at the terminal:
+```
+mkdir ~/code
+```
+Link your `data` directory to Gene's by typing the following at the terminal:
+```
+ln -sf /home/stat/ekatsevi/data ~/data
+```
+The `data` directory links to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
 
 **Set up password-less access to HPCC** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC).
 
@@ -86,6 +96,7 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 mkdir ~/bin
 cd ~/bin
 curl -s https://get.nextflow.io/ | bash
+mkdir ~/.nextflow
 ```
 
 **Point your configuration files to Gene's.** Each user has several important configuration files on HPCC. You should define yours by simply pointing to Gene's by executing the following lines on HPCC (if you are curious, you can read about symbolic links [here](https://www.freecodecamp.org/news/symlink-tutorial-in-linux-how-to-create-and-remove-a-symbolic-link/).)
