@@ -94,8 +94,8 @@ curl -s https://get.nextflow.io/ | bash
 ln -sf /home/stat/ekatsevi/.inputrc ~/.inputrc
 ln -sf /home/stat/ekatsevi/.bashrc ~/.bashrc
 ln -sf /home/stat/ekatsevi/.nextflow/config ~/.nextflow/config
-ln -sf /home/stat/ekatsevi/.research_config ~/.nextflow/.research_config
-ln -sf /home/stat/ekatsevi/.Rprofile ~/.nextflow/.Rprofile
+ln -sf /home/stat/ekatsevi/.research_config ~/.research_config
+ln -sf /home/stat/ekatsevi/.Rprofile ~/.Rprofile
 ```
 
 **Clone relevant repositories** onto HPCC by navigating to `~/code` via 
