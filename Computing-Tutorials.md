@@ -27,15 +27,15 @@ There are fundamental programming principles that apply to every language. These
 
 ## R programming
 
-At minimum, you should be familiar with Chapters 17-21 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
+At minimum, you should be familiar with Chapters 26-28 of [R for Data Science](https://r4ds.hadley.nz/). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
 
 ## Data import, wrangling, and manipulation in R
 
-We prefer the [tidyverse](https://www.tidyverse.org/) paradigm for data import, wrangling, and manipulation. Learn about these by reading Chapters 5 and 10-15 of [R for Data Science](https://r4ds.had.co.nz/index.html).
+We prefer the [tidyverse](https://www.tidyverse.org/) paradigm for data import, wrangling, and manipulation. Learn about these by reading Chapters 4, 6, 8, and 13-20 of [R for Data Science](https://r4ds.hadley.nz/).
 
 ## Data visualization in R
 
-We prefer [ggplot2](https://ggplot2.tidyverse.org/) (part of the tidyverse) for data visualization. Learn about this package by reading Chapter 3 of [R for Data Science](https://r4ds.had.co.nz/index.html). To build your ggplot2 skills further, read [the ggplot2 book](https://ggplot2-book.org/).
+We prefer [ggplot2](https://ggplot2.tidyverse.org/) (part of the tidyverse) for data visualization. Learn about this package by reading Chapters 2, 10-12 of [R for Data Science](https://r4ds.hadley.nz/). To build your ggplot2 skills further, read [the ggplot2 book](https://ggplot2-book.org/).
 
 ## R package development
 
