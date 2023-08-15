@@ -94,7 +94,8 @@ The `data` directory links to Gene's `data` directory, which already contains ma
 ```
 mkdir ~/bin
 cd ~/bin
-curl -s https://get.nextflow.io/ | bash
+wget https://github.com/nextflow-io/nextflow/releases/download/v22.10.8/nextflow
+chmod u+x nextflow
 mkdir ~/.nextflow
 ```
 
