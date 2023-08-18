@@ -5,7 +5,7 @@
 
 The following operations need to be done just once (at least per computer).
 
-* [Create a config file](https://github.com/Katsevich-Lab/lab-resources/wiki/Create-a-config-file)
+* [Create a config file](https://github.com/Katsevich-Lab/lab-resources/wiki/Create-a-local-config-file)
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
 * [Set up SSH access to GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub)
 * [Set up password-less access to HPCC](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC)
