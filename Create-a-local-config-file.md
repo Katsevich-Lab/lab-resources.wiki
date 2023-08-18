@@ -1,6 +1,6 @@
 A config file is a file residing in the home directory of a computer that contains computer-specific paths to directories. Your config file may have one of the following two forms.
 
-# Option 1 (more concise, but compatible with Mac computers only)
+# Option 1 (more concise, but only compatible with Mac)
 
 If you have a Mac computer, then your config file can be a bash script. Below is an example:
 ```
