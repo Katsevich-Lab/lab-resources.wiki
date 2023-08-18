@@ -3,7 +3,7 @@
 <details>
     <summary>[Click to expand]</summary>
 
-The following operations need to be done just once (at least per computer).
+The following operations need to be done just once per computer:
 
 * [Create a local config file](https://github.com/Katsevich-Lab/lab-resources/wiki/Create-a-local-config-file)
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
