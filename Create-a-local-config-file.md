@@ -33,6 +33,8 @@ LOCAL_SCEPTRE2_CODE_DIR=$LOCAL_CODE_DIR"sceptre2/"
 ```
 
 # Option 2 (less concise, but compatible with all computers)
+
+Regardless of your computer, your local config file can be an 
 ```
 # local paths to project-specific data directories
 LOCAL_SCEPTRE_DATA_DIR="/Users/ekatsevi/data/projects/sceptre/"
