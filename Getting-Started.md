@@ -72,7 +72,7 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 
 **Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus.
 
-**Log onto HPCC and get onto a compute node.** Log onto HPCC (by typing `ssh <username>@hpcc.wharton.upenn.edu` in your laptop's Terminal if you are on Mac or by using [MobaXterm](https://research-it.wharton.upenn.edu/tools/Mobaxterm/) if you are on Windows). When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the HPCC terminal.
+**Log onto HPCC and get onto a compute node.** Log onto HPCC (by typing `ssh <username>@hpc3.wharton.upenn.edu` in your laptop's Terminal if you are on Mac or by using [MobaXterm](https://research-it.wharton.upenn.edu/tools/Mobaxterm/) if you are on Windows). When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the HPCC terminal.
 
 **Create `data` and `code` directories.** Create your `code` directory by typing the following at the HPCC terminal:
 ```
