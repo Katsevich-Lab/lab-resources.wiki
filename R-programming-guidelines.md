@@ -52,7 +52,7 @@ All results should be produced by writing scripts and then executing those scrip
 
 In general, strive to rely as little as possible on manual operations (e.g. moving files around by pointing-and-clicking, creating folders manually, downloading files manually, etc.), instead carrying out such operations programmatically. 
 
-# Loading R packages
+# Managing R package dependencies
 
 All necessary R packages should be loaded at the top of a script.
 
