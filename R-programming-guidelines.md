@@ -54,7 +54,28 @@ In general, strive to rely as little as possible on manual operations (e.g. movi
 
 # Managing R package dependencies
 
-All necessary R packages should be loaded at the top of a script.
+R's rich ecosystem of packages is one of its strengths. However, with the increasing number of packages, managing dependencies becomes essential to ensure the reproducibility and reliability of your code. This section provides some best practices and recommended tools for handling package dependencies.
+
+## Namespace conflicts
+
+When you load multiple packages, there is potential for functions with the same name to clash, leading to ambiguity in your code. This is because different packages can have functions that share the same name.
+
+### Using `::` for explicit namespaces
+
+One way to deal with such conflicts is by explicitly specifying the package's namespace when calling the function using the `::` syntax. This ensures that the correct function from the desired package is called. For example, if both packages `A` and `B` have a function named `fun()`, and you want to use the function from package `A`, you can type `A::fun()`.
+
+### `conflicted` package
+
+Another solution is to use the [`conflicted`](https://conflicted.r-lib.org/) package. When loaded, `conflicted` will prevent you from using any function that has a namespace conflict, prompting you to specify which one you want:
+
+```
+library(conflicted)
+conflict_prefer("fun", "A") # Always use fun from package A
+```
+
+## Managing package versions with `renv`
+
+For the sake of reproducibility and easy collaboration, it is essential to track which versions of R packages were used for a given analysis. The [`renv`](https://rstudio.github.io/renv/) package can help by creating isolated, reproducible R environments. Using `renv`, you can snapshot your current package versions, ensuring that others (or yourself in the future) can replicate your environment. Try to keep your dependencies to a minimum. For example, instead of loading the entire tidyverse, load whatever constituent packages you need for your scripts.
 
 # Choosing whether an R source file should be `.R` or `.Rmd`
 
