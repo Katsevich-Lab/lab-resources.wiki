@@ -74,6 +74,8 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 
 **Log onto HPCC and get onto a compute node.** Log onto HPCC (by typing `ssh <username>@hpc3.wharton.upenn.edu` in your laptop's Terminal if you are on Mac or by using [MobaXterm](https://research-it.wharton.upenn.edu/tools/Mobaxterm/) if you are on Windows). When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the HPCC terminal.
 
+**Make sure you are part of the `ekatsevi` team.** To this end, type `getent group ekatsevi` and `qconf -su stat_ekatsevi_team` at the HPCC Terminal and make sure that your username shows up in both places. If not, let Gene know. 
+
 **Create `data` and `code` directories.** Create your `code` directory by typing the following at the HPCC terminal:
 ```
 mkdir ~/code
