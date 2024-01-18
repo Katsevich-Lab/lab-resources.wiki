@@ -4,7 +4,7 @@ All code artifacts are version-controlled via `git` and synchronized to GitHub. 
 
 # Synchronizing data
 
-Just like code is synchronized to the cloud (GitHub) using `git`, data is synchronized to the cloud (HPCC) using the command-line tool `rsync`. We've wrapped around `rsync` to create a command `hpcc` that works very similarly to `git` (see [.bash_profile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure/.bash_profile)). Once you have this `.bash_profile`, you'll be able to push and pull data directories with simple commands like
+Just like code is synchronized to the cloud (GitHub) using `git`, data is synchronized to the cloud (HPCC) using the command-line tool `rsync`. We've wrapped around `rsync` to create a command `hpcc` that works very similarly to `git` (see [.bash_profile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.bash_profile)). Once you have this `.bash_profile`, you'll be able to push and pull data directories with simple commands like
 ```
 hpcc push SYMCRT
 ``` 
