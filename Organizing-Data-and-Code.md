@@ -4,9 +4,7 @@ At the highest level, data artifacts are organized by the paper that produced th
 
 ## Data artifacts from our projects 
 
-Each project has a name, e.g. "sceptre", and a directory of the same name containing all the data artifacts produced over the course of that project. Underneath each such directory are two directories called "private" and "public" corresponding to the visibility of the files they contain. The structure of the private directory can vary by project, but one idea is to structure the sub-directories based on date. The public directory should be more structured, with one sub-folder corresponding to each bioRxiv paper version. Note that the public directories should be kept private until they are finalized, at which point they should be made public (as opposed to the private directories, which will always remain private).
-
-See the [data/projects](https://github.com/Katsevich-Lab/lab-resources/tree/main/sample-dir-structure-local/data/projects) folder of the sample directory structure for an example of how these directories may be organized.
+Each project has a name, e.g. "sceptre", and a directory of the same name containing all the data artifacts produced over the course of that project. The structure of this private directory can vary by project, but one idea is to structure the sub-directories based on date. 
 
 ## Data artifacts from external papers
 
