@@ -1,8 +1,5 @@
 # Setup
 
-<details>
-    <summary>[Click to expand]</summary>
-
 The following operations need to be done just once per computer:
 
 * [Create a local config file](https://github.com/Katsevich-Lab/lab-resources/wiki/Create-a-local-config-file)
@@ -13,13 +10,7 @@ The following operations need to be done just once per computer:
 * [Install Nextflow locally](https://github.com/Katsevich-Lab/lab-resources/wiki/Install-Nextflow-locally)
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)
 
-</details>
-
 # Fundamental skills
-
-<details>
-    <summary>[Click to expand]</summary>
-
 
 ## Language-agnostic programming principles
 
@@ -54,20 +45,12 @@ Read Part IV of [The Linux Command Line: A Complete Introduction](https://frankl
 
 Read Chapters 1 and 2 of [Pro Git](https://git-scm.com/book/en/v2).
 
-</details>
-
-
 # Lab-specific instructions
-
-<details>
-    <summary>[Click to expand]</summary>
 
 * [R programming guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/r-programming-guidelines)
 * [LaTeX guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/latex-guidelines)
 * [R Markdown report guidelines](https://github.com/Katsevich-Lab/lab-resources/wiki/Preparing-high-quality-reports-in-R-Markdown)
 * [Making QQ plots](https://rpubs.com/ekatsevi/qq-plots)
-
-</details>
 
 # Other
 
