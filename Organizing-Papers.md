@@ -8,12 +8,12 @@ Use collections for projects and tags for topics or reading status. An item can 
 
 ## Shared project references
 
-Gene's **My Library** contains his master project collections. For spaCRT, he also maintains a private [spaCRT group library](https://www.zotero.org/groups/6637615/spacrt/collections/ZHK9WGDL) with a `spacrt` collection for sharing references with collaborators. Ask Gene for a group invitation if you need access. Other projects need not have their own Zotero group; ask which library or collection a project uses.
+For spaCRT, use the private [spaCRT group library](https://www.zotero.org/groups/6637615/spacrt/collections/ZHK9WGDL) and its `spacrt` collection. Ask Gene for an invitation if you need access. For another project, ask which Zotero library or collection the team uses; not every project has a group library.
 
-**A Zotero group library is a separate library, not a live view of a collection in My Library.** Copying an item between the two creates independent copies; later metadata, tags, attachments, and additions do not automatically propagate between them. For spaCRT, Gene's My Library collection is the master and the group is a sharing copy. Check with Gene before editing or bulk-importing group references so that changes are not lost or split between the two copies. Zotero sync keeps a given library up to date across authorized devices and members; it does not mirror My Library into a group library.
+Once you join a group, its library appears in Zotero and syncs across authorized members' devices. Check with Gene before editing or bulk-importing references, since group editing permissions and project conventions may differ.
 
 ## LaTeX bibliographies
 
-For LaTeX projects, export the appropriate Zotero collection or group library to a `.bib` file. If you need an automatically updated export, install [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) and use its **Keep Updated** export option. Put the `.bib` file at the path expected by that manuscript repository and check the resulting citation keys before compiling. Do not assume that a bibliography exported from the group contains every item in Gene's master collection.
+For LaTeX projects, export the project's Zotero collection or group library to a `.bib` file. If you need an automatically updated export, install [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) and use its **Keep Updated** export option. Put the `.bib` file at the path expected by that manuscript repository and check the resulting citation keys before compiling.
 
 See Zotero's guidance on [collections and tags](https://www.zotero.org/support/collections_and_tags), [group libraries](https://www.zotero.org/support/groups), and [syncing](https://www.zotero.org/support/preferences/sync).
