@@ -14,6 +14,6 @@ Once you join a group, its library appears in Zotero and syncs across authorized
 
 ## LaTeX bibliographies
 
-Each person keeps generated bibliography files in `~/.references/`, for example `~/.references/spacrt.bib`. Use [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) to export the project's Zotero collection or group library to that path with **Keep Updated** enabled. References are synced through Zotero; the generated `.bib` files are not kept under Git version control. Configure each manuscript build to find the appropriate file in `~/.references/`, and check citation keys before compiling.
+Each person keeps generated bibliography files in `~/.references/`, for example `~/.references/spacrt.bib`. Use [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) to export the project's Zotero collection or group library to that path with **Keep Updated** enabled. References are synced through Zotero; the generated `.bib` files are not kept under Git version control. Configure each manuscript build to find the appropriate file in `~/.references/`.
 
 See Zotero's guidance on [collections and tags](https://www.zotero.org/support/collections_and_tags), [group libraries](https://www.zotero.org/support/groups), and [syncing](https://www.zotero.org/support/preferences/sync).
