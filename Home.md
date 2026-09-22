@@ -24,7 +24,7 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 
 **Code.** All code is version-controlled and pushed to Github. The lab member leading each project creates a Github repository for the project under their own account, with other lab members potentially contributing either directly or via pull request. Computational lab resources, like code to download and process datasets, are housed at the Katsevich Lab [Github organization](https://github.com/Katsevich-Lab).
 
-**Papers.** Papers (written by others) are organized via [Mendeley](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers), which also automatically creates bibliography files. Each project has a corresponding Mendeley group including the relevant lab members.
+**Papers.** Papers (written by others) are organized in [Zotero](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers). Project collections and, where needed, group libraries support collaboration; bibliography files can be exported for manuscripts.
 
 ## Acknowledgments
 

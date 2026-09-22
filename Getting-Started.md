@@ -9,7 +9,7 @@ Here's how to get up to speed if you're just starting out!
 
 **Join the Github organization.** Create a Github account if you haven't already. Ask Gene to invite you to join the Github organization.
 
-**Join Mendeley group(s).** Create a Mendeley account online, and ask Gene to invite you to join any relevant Mendeley groups.
+**Set up Zotero.** Create a Zotero account and ask Gene whether your project uses a shared Zotero group library. For spaCRT, ask for an invitation to the private group library.
 
 **Get access to PARCC Betty.** Ask Gene to add your PennKey to the lab's Betty compute and VAST storage allocations in ColdFront. Follow [PARCC's getting-started guide](https://parcc.upenn.edu/training/getting-started/) to activate your account.
 
@@ -39,7 +39,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up your Terminal.** Use your preferred shell; changing your default shell to Bash is not required for Betty. The sample `.bash_profile` in the repository contains an older HPCC synchronization helper and should not be copied as Betty setup. Terminal history search can be configured using [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) (optional).
 
-**Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
+**Install and set up Zotero.** Install the desktop app and browser connector, enable syncing, and follow [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers). For LaTeX work, install Better BibTeX if your project uses an automatically updated bibliography export.
 
 **Install R and RStudio.** If you don't already have R or RStudio, follow the instructions [here](https://www.rstudio.com/products/rstudio/download/). 
 
