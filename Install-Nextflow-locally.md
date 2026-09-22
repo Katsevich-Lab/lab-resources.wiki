@@ -1,23 +1,16 @@
-Check whether you have Java version 17 or higher installed via
+# Install Nextflow locally
+
+Check the [current Nextflow installation requirements and instructions](https://docs.seqera.io/nextflow/install) first. Nextflow needs a compatible Java installation and Bash to run; your login shell may still be Bash or zsh. Check Java with `java -version`.
+
+The official self-install method downloads `nextflow`, makes it executable, and places it in a directory on your `PATH`. For example:
+
+```sh
+curl -s https://get.nextflow.io | bash
+chmod +x nextflow
+mkdir -p "$HOME/.local/bin"
+mv nextflow "$HOME/.local/bin/"
 ```
-java -version
-```
-If not, install a supported JDK before installing Nextflow; see the [Nextflow installation requirements](https://www.nextflow.io/docs/latest/install.html).
 
-Next, type the following commands in the Terminal to get Nextflow set up:
-```
-cd ~
-mkdir bin
-cd bin
-curl -s https://get.nextflow.io/ | bash
-```
+If `~/.local/bin` is not already on your `PATH`, add `export PATH="$HOME/.local/bin:$PATH"` to the startup file for **your** shell (for example, `~/.zshrc` for zsh, or the Bash startup file your terminal reads, such as `~/.bash_profile` or `~/.bashrc`), then open a new shell. Verify with `nextflow info`.
 
-In addition, add the following line to your local `~/.bash_profile`:
-```export PATH="$HOME/bin:$PATH"```
-
-Finally, either restart your Terminal window or source your `.bash_profile`:
-```source ~/.bash_profile```
-
-To check whether you’ve installed Nextflow properly, you can type `nextflow run hello` to run a small “Hello World” pipeline.
-
-Note for PARCC Betty: install your own Nextflow executable, then link `~/.nextflow/config` to `/vast/projects/ekatsevi/wharton/config/nextflow.config` as described in [Getting Started](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started#set-up-parcc-betty). Do not use this Betty/Slurm config for runs on your laptop. For current Java and installation requirements, check the [Nextflow documentation](https://www.nextflow.io/docs/latest/install.html).
+On PARCC Betty, install Nextflow in your own account and link `~/.nextflow/config` to the [shared Betty configuration](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started#set-up-parcc-betty). Do not use the Betty/Slurm config for runs on your laptop.

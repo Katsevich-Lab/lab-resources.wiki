@@ -47,10 +47,11 @@ tibble(x = 1:100, y = 5*x + rnorm(100, sd = 100)) %>%  # generate data
 # Figures
 
 Figures are very important tools to convey information to readers, and
-they should be constructed thoughtfully. Please read [Chapter
-28](https://r4ds.had.co.nz/graphics-for-communication.html) of R for
-Data Science, which is a good reference for producing high-quality
-figures. Here we discuss some of the most important elements.
+they should be constructed thoughtfully. Please read the
+[Data visualization](https://r4ds.hadley.nz/data-visualize.html) and
+[Communication](https://r4ds.hadley.nz/communication.html) chapters of
+*R for Data Science*, second edition, for guidance on producing
+high-quality figures. Here we discuss some of the most important elements.
 
 ## Sizing
 

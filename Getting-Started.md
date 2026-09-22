@@ -37,13 +37,13 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up your local config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). 
 
-**Set up your Terminal.** Use your preferred shell; changing your default shell to Bash is not required for Betty. The sample `.bash_profile` in the repository contains an older HPCC synchronization helper and should not be copied as Betty setup. Terminal history search can be configured using [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) (optional).
+**Set up your Terminal.** Use your preferred shell; changing your default shell to Bash is not required for Betty. The sample `.bash_profile` in the repository contains an older HPCC synchronization helper and should not be copied as Betty setup. The optional [`.inputrc` history-search setup](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) applies to Bash and other shells that use GNU Readline; other shells have their own key-binding settings.
 
 **Install and set up Zotero.** Install the desktop app and browser connector, enable syncing, and follow [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers). For LaTeX work, install Better BibTeX if your project uses an automatically updated bibliography export.
 
 **Install R and RStudio.** If you don't already have R or RStudio, follow the instructions [here](https://www.rstudio.com/products/rstudio/download/). 
 
-**Set up your `.Rprofile`.** Copy this [.Rprofile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.Rprofile) to your home directory.
+**Set up your `.Rprofile`.** If you need the `.get_config_path()` helper on your laptop, copy the [sample `.Rprofile`](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.Rprofile) to your home directory, after checking for an existing file. It does not need to load `devtools` or `conflicted` at every R startup. On Betty, use the shared `.Rprofile` below instead.
 
 **Install a LaTeX distribution and a LaTeX editor.** If you don't already have a LaTeX distribution installed, install [TeX Live](https://www.tug.org/texlive/). If you don't already have a LaTeX editor, install [Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/).
 
@@ -97,7 +97,7 @@ ln -s /vast/projects/ekatsevi/wharton/config/Renviron.shared ~/.Renviron
 ln -s /vast/projects/ekatsevi/wharton/config/nextflow.config ~/.nextflow/config
 ```
 
-The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
+The shared `.inputrc` enables prefix search through command history in Bash and other GNU Readline shells. The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
 
 **Set up Git and software in your own account.** Set your own Git name and email with `git config --global user.name "Your Name"` and `git config --global user.email "you@example.edu"`. [Register your own SSH key with GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub) and verify with `ssh -T git@github.com`. Use `module spider r` to inspect the available R modules; the current shared Nextflow config uses `arch/zen4` and `r/4.5.2`. Load the architecture module on its own line before loading R. Install your own Nextflow executable if you use Nextflow, following the [official installation instructions](https://www.nextflow.io/docs/latest/install.html), and check `nextflow -version`.
 

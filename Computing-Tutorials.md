@@ -19,15 +19,15 @@ There are fundamental programming principles that apply to every language. These
 
 ## R programming
 
-At minimum, you should be familiar with Chapters 26-28 of [R for Data Science](https://r4ds.hadley.nz/). To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
+At minimum, read the [functions, iteration, and base R chapters (25-27)](https://r4ds.hadley.nz/) of *R for Data Science*, second edition. To build your R programming skills further, read [Advanced R](https://adv-r.hadley.nz/index.html).
 
 ## Data import, wrangling, and manipulation in R
 
-We prefer the [tidyverse](https://www.tidyverse.org/) paradigm for data import, wrangling, and manipulation. Learn about these by reading Chapters 4, 6, 8, and 13-20 of [R for Data Science](https://r4ds.hadley.nz/).
+We prefer the [tidyverse](https://www.tidyverse.org/) paradigm for data import, wrangling, and manipulation. Start with the [data import](https://r4ds.hadley.nz/data-import.html), [data tidying](https://r4ds.hadley.nz/data-tidy.html), [data transformation](https://r4ds.hadley.nz/data-transform.html), and [joins](https://r4ds.hadley.nz/joins.html) chapters of *R for Data Science*, second edition.
 
 ## Data visualization in R
 
-We prefer [ggplot2](https://ggplot2.tidyverse.org/) (part of the tidyverse) for data visualization. Learn about this package by reading Chapters 2, 10-12 of [R for Data Science](https://r4ds.hadley.nz/). To build your ggplot2 skills further, read [the ggplot2 book](https://ggplot2-book.org/).
+We prefer [ggplot2](https://ggplot2.tidyverse.org/) (part of the tidyverse) for data visualization. Start with the [data visualization](https://r4ds.hadley.nz/data-visualize.html) chapter of *R for Data Science*, second edition. To build your ggplot2 skills further, read [the ggplot2 book](https://ggplot2-book.org/).
 
 ## R package development
 
@@ -57,19 +57,7 @@ Read Chapters 1 and 2 of [Pro Git](https://git-scm.com/book/en/v2).
 <details>
     <summary>[Click to expand]</summary>
 
-## Archive
-* [Installing and using `rclone`](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
-
-## To fill in
-* Nextflow programming
-* Running a numerical simulation
-* Continuous integration
-* Creating a figure for a paper
-* Using a computer cluster
-* Processing a raw dataset
-* Creating a personal website
-* Building a pipeline to analyze a real dataset
-* Writing a manuscript
-* Revising a manuscript and writing a response to referees
+## Historical reference
+* [Archived Box/rclone workflow](https://github.com/Katsevich-Lab/lab-resources/wiki/Installing-and-Using-rclone)
 
 </details>
