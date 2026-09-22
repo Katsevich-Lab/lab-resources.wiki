@@ -8,9 +8,7 @@ Use collections for projects and tags for topics or reading status. An item can 
 
 ## Shared project references
 
-Ask Gene which Zotero library or collection your project uses and request an invitation if it has a shared group library. Not every project needs its own group library.
-
-Once you join a group, its library appears in Zotero and syncs across authorized members' devices. Check with Gene before editing or bulk-importing references, since group editing permissions and project conventions may differ.
+Ask Gene which Zotero library or collection your project uses and request an invitation if it has a shared group library. Not every project needs its own group library. Once you join a group, its library appears in Zotero and syncs across authorized members' devices.
 
 ## LaTeX bibliographies
 
