@@ -8,7 +8,7 @@ Use collections for projects and tags for topics or reading status. An item can 
 
 ## Shared project references
 
-For spaCRT, use the private [spaCRT group library](https://www.zotero.org/groups/6637615/spacrt/collections/ZHK9WGDL) and its `spacrt` collection. Ask Gene for an invitation if you need access. For another project, ask which Zotero library or collection the team uses; not every project has a group library.
+Ask Gene which Zotero library or collection your project uses and request an invitation if it has a shared group library. Not every project needs its own group library.
 
 Once you join a group, its library appears in Zotero and syncs across authorized members' devices. Check with Gene before editing or bulk-importing references, since group editing permissions and project conventions may differ.
 

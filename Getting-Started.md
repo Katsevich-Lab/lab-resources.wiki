@@ -9,7 +9,7 @@ Here's how to get up to speed if you're just starting out!
 
 **Join the Github organization.** Create a Github account if you haven't already. Ask Gene to invite you to join the Github organization.
 
-**Set up Zotero.** Create a Zotero account and ask Gene whether your project uses a shared Zotero group library. For spaCRT, ask for an invitation to the private group library.
+**Set up Zotero.** Create a Zotero account and ask Gene which library or collection your project uses and whether you need an invitation to a shared group library.
 
 **Get access to PARCC Betty.** Ask Gene to add your PennKey to the lab's Betty compute and VAST storage allocations in ColdFront. Follow [PARCC's getting-started guide](https://parcc.upenn.edu/training/getting-started/) to activate your account.
 
