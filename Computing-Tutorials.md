@@ -5,7 +5,7 @@ The following operations need to be done just once per computer:
 * [Create a local config file](https://github.com/Katsevich-Lab/lab-resources/wiki/Create-a-local-config-file)
 * [Generate an SSH key](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key)
 * [Set up SSH access to GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub)
-* [Set up password-less access to HPCC](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC)
+* [Set up SSH access to PARCC Betty](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC)
 * [Set up Terminal command history search](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search)
 * [Install Nextflow locally](https://github.com/Katsevich-Lab/lab-resources/wiki/Install-Nextflow-locally)
 * [Install Visual Studio Code and LaTeX Workshop](https://mathjiajia.github.io/vscode-and-latex/)

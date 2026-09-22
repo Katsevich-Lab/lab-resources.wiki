@@ -11,7 +11,7 @@ Here's how to get up to speed if you're just starting out!
 
 **Join Mendeley group(s).** Create a Mendeley account online, and ask Gene to invite you to join any relevant Mendeley groups.
 
-**Get a Wharton HPCC account.** Follow the instructions [online](https://research-it.wharton.upenn.edu/documentation/getting-an-account/) to get an HPCC account. 
+**Get access to PARCC Betty.** Ask Gene to add your PennKey to the lab's Betty compute and VAST storage allocations in ColdFront. Follow [PARCC's getting-started guide](https://parcc.upenn.edu/training/getting-started/) to activate your account.
 
 </details>
 
@@ -37,11 +37,7 @@ Read through the "General", "Data and Code", and "Papers" sections of this wiki 
 
 **Set up your local config file.** Set up your config file to point to the project and data directories by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code#paths-to-data-artifacts). 
 
-**Set up your Terminal.** If you do not have a file named `.bash_profile` in your home directory, then copy [.bash_profile](https://github.com/Katsevich-Lab/lab-resources/blob/main/sample-dir-structure-local/.bash_profile) there. Otherwise, paste the contents of the above file at the end of your existing `.bash_profile`. Make `bash` your default shell by executing the command
-```
-chsh -s /bin/bash
-```
-from your Terminal. Finally, set up Terminal command history search by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) (optional but useful).
+**Set up your Terminal.** Use your preferred shell; changing your default shell to Bash is not required for Betty. The sample `.bash_profile` in the repository contains an older HPCC synchronization helper and should not be copied as Betty setup. Terminal history search can be configured using [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Terminal-command-history-search) (optional).
 
 **Install and set up Mendeley.** Download the Mendeley Desktop software if you haven't already, and set it up by following the instructions on [this page](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
@@ -65,59 +61,53 @@ git clone git@github.com:Katsevich-Lab/symcrt-project.git
 </details>
 
 
-# Set up Wharton HPCC
+# Set up PARCC Betty
 
 <details>
     <summary>[Click to expand]</summary>
 
-**Gain access to HPCC.** Follow the [instructions](https://research-it.wharton.upenn.edu/documentation/access/) to gain access to HPCC, if you don't already have it. This will require first [setting up a VPN](https://research-it.wharton.upenn.edu/documentation/access/vpn/) if you'd like to access HPCC from off-campus.
+**Confirm access.** Gene must add your PennKey to the lab's Betty compute and VAST storage allocations in [ColdFront](https://parcc.upenn.edu/training/faculty-info/coldfront/). PARCC says new accounts and memberships can take up to an hour to propagate. You need both login/compute access and permission to the lab's project storage. If you cannot log in or read the expected data directories, contact Gene rather than using someone else's account.
 
-**Log onto HPCC and get onto a compute node.** Log onto HPCC (by typing `ssh <username>@hpc3.wharton.upenn.edu` in your laptop's Terminal if you are on Mac or by using [MobaXterm](https://research-it.wharton.upenn.edu/tools/Mobaxterm/) if you are on Windows). When you first enter HPCC, you land in a *login node,* which is like a lobby area. Pretty much always, you'll want to get onto a "compute node", which is where the computing action takes place. To get onto a compute node, type `qlogin` at the HPCC terminal.
+**Log in.** Connect to Penn GlobalProtect VPN when off campus, then follow [PARCC's Betty login instructions](https://parcc.upenn.edu/training/getting-started/logging-in/). One supported route is:
 
-**Make sure you are part of the `ekatsevi` team.** To this end, type `getent group ekatsevi` and `qconf -su stat_ekatsevi_team` at the HPCC Terminal and make sure that your username shows up in both places. If not, let Gene know. 
-
-**Create `data` and `code` directories.** Create your `code` directory by typing the following at the HPCC terminal:
-```
-mkdir ~/code
-```
-Link your `data` directory to Gene's by typing the following at the HPCC terminal:
-```
-ln -sf /home/stat/ekatsevi/data ~/data
-```
-The `data` directory links to Gene's `data` directory, which already contains many files relevant to our work. The `code` directory will house git repositories relevant to your work. 
-
-**Set up password-less access to HPCC** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-password-less-access-to-HPCC).
-
-**Generate an SSH key** without a passphrase (and therefore no need to cache the passphrase) by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Generate-an-SSH-key).
-
-**Set up SSH access to GitHub** by following [these instructions](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub). 
-
-**Install Nextflow** if you need Nextflow for your work. To do so, execute the following lines on HPCC:
-```
-mkdir ~/bin
-cd ~/bin
-curl -s https://get.nextflow.io/ | bash
-chmod u+x nextflow
-mkdir ~/.nextflow
+```sh
+kinit <PennKey>@UPENN.EDU
+ssh <PennKey>@login.betty.parcc.upenn.edu
 ```
 
-**Point your configuration files to Gene's.** Each user has several important configuration files on HPCC. You should define yours by simply pointing to Gene's by executing the following lines on HPCC (if you are curious, you can read about symbolic links [here](https://www.freecodecamp.org/news/symlink-tutorial-in-linux-how-to-create-and-remove-a-symbolic-link/).)
+The login node is for editing, inspecting files, and submitting jobs. Use Slurm (`srun`, `salloc`, or `sbatch`) for computation; `qlogin` and `qsub` were HPC3 commands and do not apply on Betty. See [PARCC's Slurm guide](https://parcc.upenn.edu/training/slurm/).
 
-```
-ln -sf /home/stat/ekatsevi/.inputrc ~/.inputrc
-ln -sf /home/stat/ekatsevi/.bashrc ~/.bashrc
-ln -sf /home/stat/ekatsevi/.nextflow/config ~/.nextflow/config
-ln -sf /home/stat/ekatsevi/.research_config ~/.research_config
-ln -sf /home/stat/ekatsevi/.Rprofile ~/.Rprofile
+**Find the lab data.** The lab's VAST allocation is `/vast/projects/ekatsevi/wharton`. Project-generated data live in `data/projects/`; shared imported datasets live in `data/external/`. Use the directories you have been granted access to. If you want the familiar `~/data` shortcut and do not already have a directory with that name, run:
+
+```sh
+ln -s /vast/projects/ekatsevi/wharton/data ~/data
+mkdir -p ~/code
 ```
 
-**Clone relevant repositories** onto HPCC by navigating to `~/code` via 
+Keep your Git clones in `~/code`; clone only repositories relevant to your work. Do not copy repositories from HPC3 just to preserve old checkout state.
+
+**Use the shared lab configuration.** The files in `/vast/projects/ekatsevi/wharton/config/` contain the Betty-specific paths and Nextflow settings. Inspect any existing dotfiles before creating these links; `ln -s` will refuse to replace them. Do **not** link to Gene's private home directory or copy his `.bashrc`.
+
+```sh
+mkdir -p ~/.nextflow
+ln -s /vast/projects/ekatsevi/wharton/config/research_config ~/.research_config
+ln -s /vast/projects/ekatsevi/wharton/config/Rprofile ~/.Rprofile
+ln -s /vast/projects/ekatsevi/wharton/config/Renviron.shared ~/.Renviron
+ln -s /vast/projects/ekatsevi/wharton/config/nextflow.config ~/.nextflow/config
 ```
-cd ~/code
+
+The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
+
+**Set up Git and software in your own account.** Set your own Git name and email with `git config --global user.name "Your Name"` and `git config --global user.email "you@example.edu"`. [Register your own SSH key with GitHub](https://github.com/Katsevich-Lab/lab-resources/wiki/Set-up-SSH-access-to-GitHub) and verify with `ssh -T git@github.com`. Use `module spider r` to inspect the available R modules; the current shared Nextflow config uses `arch/zen4` and `r/4.5.2`. Load the architecture module on its own line before loading R. Install your own Nextflow executable if you use Nextflow, following the [official installation instructions](https://www.nextflow.io/docs/latest/install.html), and check `nextflow -version`.
+
+**Run a small test on a compute node** before a real pipeline. Check that you can read the needed data and write in your assigned project directory. Load the modules on separate lines, then check that the renv path resolves to your username:
+
+```sh
+module load arch/zen4
+module load r/4.5.2
+Rscript -e 'cat(Sys.getenv("RENV_PATHS_CACHE"), "\n")'
 ```
-and then running commands like 
-```
-git clone git@github.com:Katsevich-Lab/symcrt2-project.git
-```
+
+Nextflow's `standard` profile submits tasks through Slurm; use its `local` profile only inside a Slurm allocation. If anything is denied, report the exact path and command to Gene.
 
 </details>

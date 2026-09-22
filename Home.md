@@ -12,7 +12,7 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 
 **Portability.** Our code needs to be run across many machines. We ourselves work sometimes on our laptops and sometimes on one or more computer clusters available to us. Other people run our code on their own machines, either to reproduce our results or to apply our methods to their data. We therefore must always keep portability in mind, e.g. by avoiding absolute file paths or by testing our code on multiple machines.
 
-**Synchronization.** Because our code and data live in multiple places, it's important to make sure these artifacts remain synchronized. To this end, each artifact we work with has a central location in the cloud. Data is synchronized to Wharton HPCC, code is synchronized to Github (either the Katsevich Lab Github or lab members' individual accounts), and papers are synchronized to project-specific groups on Mendeley.
+**Synchronization.** Because our code and data live in multiple places, it's important to know their authoritative locations. Active shared research data live in the lab's PARCC Betty project storage; code is version-controlled on GitHub (either the Katsevich Lab organization or lab members' individual accounts). Not every archived or externally downloadable dataset is necessarily present on Betty. Papers are organized as described in [Organizing Papers](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Papers).
 
 **Scalability.** Genomics data are growing increasingly large, as is the computational cost of analyzing them. We are mindful of these computational challenges and strive to develop efficient software and data structures. For example, we work with sparse and/or out-of-memory representations of our data and employ high performance parallel computing paradigms for computation. 
 
@@ -20,7 +20,7 @@ The mission of the Katsevich Lab is to unravel the regulatory wiring of the huma
 
 **Communication.** [Slack](http://katsevichlab.slack.com/) is used for all lab communications. In addition to supporting direct messaging between lab members, this workspace has channels for each research project as well as general channels for things like computing and literature. Email only should be used for communications with people outside the lab.
 
-**Data.** All data artifacts relevant to our research (datasets and results, created by us or by others, raw or processed, private or public) is synchronized to Wharton HPCC.  
+**Data.** Active shared data and results are organized under `/vast/projects/ekatsevi/wharton/data/` on PARCC Betty. Project results are under `projects/`; imported external datasets are under `external/`. Access depends on your project role. See [Organizing Data and Code](https://github.com/Katsevich-Lab/lab-resources/wiki/Organizing-Data-and-Code).
 
 **Code.** All code is version-controlled and pushed to Github. The lab member leading each project creates a Github repository for the project under their own account, with other lab members potentially contributing either directly or via pull request. Computational lab resources, like code to download and process datasets, are housed at the Katsevich Lab [Github organization](https://github.com/Katsevich-Lab).
 
