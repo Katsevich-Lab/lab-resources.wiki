@@ -14,6 +14,6 @@ Once you join a group, its library appears in Zotero and syncs across authorized
 
 ## LaTeX bibliographies
 
-For LaTeX projects, export the project's Zotero collection or group library to a `.bib` file. If you need an automatically updated export, install [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) and use its **Keep Updated** export option. Put the `.bib` file at the path expected by that manuscript repository and check the resulting citation keys before compiling.
+For LaTeX projects, [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) can export the project's collection or group library to a `.bib` file with **Keep Updated** enabled. The old Mendeley setup used a per-person directory such as `~/.references/spacrt.bib`; that remains a reasonable place for an automatically updated *working* export and need not itself be under version control. Make sure the manuscript build can find the file on every machine where it runs, and check citation keys before compiling. Some existing manuscript repositories instead track a `.bib` file or a frozen submission copy, so follow that repository's build instructions rather than assuming all projects use the home-directory convention.
 
 See Zotero's guidance on [collections and tags](https://www.zotero.org/support/collections_and_tags), [group libraries](https://www.zotero.org/support/groups), and [syncing](https://www.zotero.org/support/preferences/sync).
