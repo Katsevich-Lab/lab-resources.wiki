@@ -1,4 +1,4 @@
-A config file is a file named `.research_config` in your home directory containing paths to data and code. Your laptop's file should use paths for **your** machine and PennKey. On Betty, link to the lab's shared `research_config` as described in [Getting Started](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started#set-up-parcc-betty); do not use the laptop example there.
+A config file is a file named `.research_config` in your home directory containing paths to data and code. Your laptop's file should use paths for **your** machine and PennKey. On Betty, link to the lab's shared `.research_config` as described in [Getting Started](https://github.com/Katsevich-Lab/lab-resources/wiki/Getting-Started#set-up-parcc-betty); do not use the laptop example there.
 
 # Option 1 (concise, for a Bash-compatible shell)
 
@@ -56,4 +56,3 @@ REMOTE_XIE_2019_DATA_DIR="<PennKey>@login.betty.parcc.upenn.edu:/vast/projects/e
 LOCAL_SCEPTRE_CODE_DIR="$HOME/code/research/sceptre/"
 LOCAL_SCEPTRE2_CODE_DIR="$HOME/code/research/sceptre2/"
 ```
-

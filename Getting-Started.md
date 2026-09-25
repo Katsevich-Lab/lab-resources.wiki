@@ -90,9 +90,9 @@ Keep your Git clones in `~/code`; clone only repositories relevant to your work.
 
 ```sh
 mkdir -p ~/.nextflow
-ln -s /vast/projects/ekatsevi/wharton/config/research_config ~/.research_config
+ln -s /vast/projects/ekatsevi/wharton/config/.research_config ~/.research_config
 ln -s /vast/projects/ekatsevi/wharton/config/inputrc ~/.inputrc
-ln -s /vast/projects/ekatsevi/wharton/config/Rprofile ~/.Rprofile
+ln -s /vast/projects/ekatsevi/wharton/config/.Rprofile ~/.Rprofile
 ln -s /vast/projects/ekatsevi/wharton/config/Renviron.shared ~/.Renviron
 ln -s /vast/projects/ekatsevi/wharton/config/nextflow.config ~/.nextflow/config
 ```
