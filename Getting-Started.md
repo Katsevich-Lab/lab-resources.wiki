@@ -86,7 +86,7 @@ mkdir -p ~/code
 
 Keep your Git clones in `~/code`; clone only repositories relevant to your work. Do not copy repositories from HPC3 just to preserve old checkout state.
 
-**Use the shared lab configuration.** The files in `/vast/projects/ekatsevi/wharton/config/` contain the Betty-specific paths and Nextflow settings. Inspect any existing dotfiles before creating these links; `ln -s` will refuse to replace them. Do **not** link to Gene's private home directory or copy his `.bashrc`.
+**Use the shared lab configuration.** The files in `/vast/projects/ekatsevi/wharton/config/` contain the Betty-specific paths and Nextflow settings. Their source is version-controlled in [`lab-resources/betty-config`](https://github.com/Katsevich-Lab/lab-resources/tree/main/betty-config); Gene updates the shared Betty checkout after changes are pushed. Inspect any existing dotfiles before creating these links; `ln -s` will refuse to replace them. Do **not** link to Gene's private home directory or copy his `.bashrc`.
 
 ```sh
 mkdir -p ~/.nextflow
@@ -104,6 +104,8 @@ ln -s /vast/projects/ekatsevi/wharton/config/.bash_aliases ~/.bash_aliases
 ```
 
 If you already have a `~/.bash_aliases`, keep it and add `. /vast/projects/ekatsevi/wharton/config/.bash_aliases` on a new line there. Keep your existing `.bashrc` and login startup files. Open a new terminal after setup. Batch scripts should explicitly source `~/.research_config` when needed and load their required modules; they should not rely on interactive `.bashrc` startup. If you previously linked to `config/inputrc` or `config/Renviron.shared`, update those links to the dotted filenames above after inspecting them.
+
+To propose a change to shared configuration, edit `betty-config/` in your own clone of `lab-resources` and push the change for review. Do not edit the shared Betty checkout directly or add credentials to these files.
 
 The shared `.inputrc` enables prefix search through command history in Bash and other GNU Readline shells. The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
 
