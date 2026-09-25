@@ -97,15 +97,13 @@ ln -s /vast/projects/ekatsevi/wharton/config/.Renviron ~/.Renviron
 ln -s /vast/projects/ekatsevi/wharton/config/nextflow.config ~/.nextflow/config
 ```
 
-For Bash, add the following block once at the end of your own `~/.bashrc`. It loads the data-path variables from `~/.research_config` into interactive shells. Keep your existing `.bashrc` and login startup files; do not replace them with a shared symlink or create a `.bash_profile` that bypasses an existing `.profile`.
+For Bash, the default `~/.bashrc` already sources `~/.bash_aliases`. If you do not have that file, link it to the shared lab fragment to load the data-path variables from `~/.research_config` into interactive shells:
 
 ```sh
-if [ -r /vast/projects/ekatsevi/wharton/config/.bashrc.shared ]; then
-    . /vast/projects/ekatsevi/wharton/config/.bashrc.shared
-fi
+ln -s /vast/projects/ekatsevi/wharton/config/.bash_aliases ~/.bash_aliases
 ```
 
-Open a new terminal after setup. Batch scripts should explicitly source `~/.research_config` when needed and load their required modules; they should not rely on interactive `.bashrc` startup. If you previously linked to `config/inputrc` or `config/Renviron.shared`, update those links to the dotted filenames above after inspecting them.
+If you already have a `~/.bash_aliases`, keep it and add `. /vast/projects/ekatsevi/wharton/config/.bash_aliases` on a new line there. Keep your existing `.bashrc` and login startup files. Open a new terminal after setup. Batch scripts should explicitly source `~/.research_config` when needed and load their required modules; they should not rely on interactive `.bashrc` startup. If you previously linked to `config/inputrc` or `config/Renviron.shared`, update those links to the dotted filenames above after inspecting them.
 
 The shared `.inputrc` enables prefix search through command history in Bash and other GNU Readline shells. The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
 
