@@ -91,11 +91,21 @@ Keep your Git clones in `~/code`; clone only repositories relevant to your work.
 ```sh
 mkdir -p ~/.nextflow
 ln -s /vast/projects/ekatsevi/wharton/config/.research_config ~/.research_config
-ln -s /vast/projects/ekatsevi/wharton/config/inputrc ~/.inputrc
+ln -s /vast/projects/ekatsevi/wharton/config/.inputrc ~/.inputrc
 ln -s /vast/projects/ekatsevi/wharton/config/.Rprofile ~/.Rprofile
-ln -s /vast/projects/ekatsevi/wharton/config/Renviron.shared ~/.Renviron
+ln -s /vast/projects/ekatsevi/wharton/config/.Renviron ~/.Renviron
 ln -s /vast/projects/ekatsevi/wharton/config/nextflow.config ~/.nextflow/config
 ```
+
+For Bash, add the following block once at the end of your own `~/.bashrc`. It loads the data-path variables from `~/.research_config` into interactive shells. Keep your existing `.bashrc` and login startup files; do not replace them with a shared symlink or create a `.bash_profile` that bypasses an existing `.profile`.
+
+```sh
+if [ -r /vast/projects/ekatsevi/wharton/config/.bashrc.shared ]; then
+    . /vast/projects/ekatsevi/wharton/config/.bashrc.shared
+fi
+```
+
+Open a new terminal after setup. Batch scripts should explicitly source `~/.research_config` when needed and load their required modules; they should not rely on interactive `.bashrc` startup. If you previously linked to `config/inputrc` or `config/Renviron.shared`, update those links to the dotted filenames above after inspecting them.
 
 The shared `.inputrc` enables prefix search through command history in Bash and other GNU Readline shells. The shared `.Renviron` expands `${USER}` so each person has a **separate** renv cache at `/vast/projects/ekatsevi/wharton/renv-cache-<PennKey>`. The Nextflow config similarly gives each user a separate VAST work directory. Neither setting points to Gene's private cache or work directory.
 
